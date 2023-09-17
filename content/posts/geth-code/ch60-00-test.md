@@ -1,7 +1,7 @@
 ---
 title: Tests in Geth
 description: Geth 中的测试代码
-slug: dioe-tests
+slug: geth-tests
 date: 2023-09-12T00:24:09+08:00
 featured: false
 draft: true
