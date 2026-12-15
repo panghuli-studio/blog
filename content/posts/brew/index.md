@@ -8,6 +8,9 @@ license:
 hidden: false
 comments: true
 draft: false
+robots: "noindex, follow"
+sitemap:
+  disable: true
 categories: ["开发工具"]
 tags: ["homebrew", "macos", "package-manager"]
 ---

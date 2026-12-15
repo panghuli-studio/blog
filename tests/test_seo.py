@@ -99,6 +99,49 @@ class SeoChecks(unittest.TestCase):
     def tearDownClass(cls):
         cls.tmp.cleanup()
 
+    def test_renamed_taxonomy_urls_redirect_to_existing_topics(self):
+        redirects = {
+            "/series/page/2/": "/series/",
+            "/tags/page/3/": "/tags/",
+            "/categories/optimism/": "/tags/optimism/",
+            "/categories/cryptography/": "/categories/密码学/",
+            "/categories/raspi/": "/tags/raspberry-pi/",
+            "/categories/distribute-storage/": "/tags/distributed-storage/",
+            "/categories/grpc/": "/tags/grpc/",
+            "/categories/protocol/": "/tags/protobuf/",
+            "/categories/solidity/": "/tags/solidity/",
+            "/tags/share/": "/tags/file-sharing/",
+            "/tags/k8s/": "/tags/kubernetes/",
+            "/tags/raspi/": "/tags/raspberry-pi/",
+            "/tags/brew/": "/tags/homebrew/",
+            "/tags/explorer/": "/tags/block-explorer/",
+        }
+        for old, current in redirects.items():
+            with self.subTest(old=old):
+                alias = self.public / old.lstrip("/") / "index.html"
+                self.assertTrue(alias.is_file(), f"Missing legacy URL: {old}")
+                parser = HeadParser()
+                parser.feed(alias.read_text())
+                self.assertEqual([unquote(url) for url in parser.canonicals], [SITE + current])
+                self.assertRegex(alias.read_text(), r'http-equiv=[\"\']?refresh')
+                self.assertTrue((self.public / current.lstrip("/") / "index.html").is_file())
+                self.assertNotIn(SITE + old, self.pages)
+
+    def test_unfinished_posts_are_accessible_but_not_submitted_for_indexing(self):
+        paths = [
+            "/posts/brew/",
+            "/posts/ethereum/optimism/bedrock/op-sequencer-batch-submitter/",
+            "/posts/ethereum/optimism/bedrock/op-l2-output-submitter/",
+            "/posts/understanding-plonk/",
+        ]
+        for path in paths:
+            with self.subTest(path=path):
+                parser = HeadParser()
+                parser.feed((self.public / path.lstrip("/") / "index.html").read_text())
+                self.assertEqual(parser.meta.get("robots"), "noindex, follow")
+                self.assertEqual(parser.canonicals, [SITE + path])
+                self.assertNotIn(SITE + path, self.pages)
+
     def test_site_icons_are_small_and_present(self):
         # 图标和头像每页都加载，原图 2850px、4.7 MB 时首页移动端 LCP 4.1 s。
         for name in ["images/logo.webp", "images/profile.webp", "apple-touch-icon.png"]:
