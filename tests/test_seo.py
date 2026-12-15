@@ -81,8 +81,15 @@ class SeoChecks(unittest.TestCase):
         )
 
         sitemap = (cls.public / "sitemap.xml").read_text()
+        sitemap_urls = []
+        if "<sitemapindex" in sitemap:
+            for sub in re.findall(r"<loc>([^<]+)</loc>", sitemap):
+                sub_path = cls.public / unquote(sub.removeprefix(SITE + "/"))
+                sitemap_urls.extend(re.findall(r"<loc>([^<]+)</loc>", sub_path.read_text()))
+        else:
+            sitemap_urls = re.findall(r"<loc>([^<]+)</loc>", sitemap)
         cls.pages = {}
-        for url in re.findall(r"<loc>([^<]+)</loc>", sitemap):
+        for url in sitemap_urls:
             path = cls.public / unquote(url.removeprefix(SITE + "/")) / "index.html"
             parser = HeadParser()
             parser.feed(path.read_text())
@@ -91,6 +98,49 @@ class SeoChecks(unittest.TestCase):
     @classmethod
     def tearDownClass(cls):
         cls.tmp.cleanup()
+
+    def test_renamed_taxonomy_urls_redirect_to_existing_topics(self):
+        redirects = {
+            "/series/page/2/": "/series/",
+            "/tags/page/3/": "/tags/",
+            "/categories/optimism/": "/tags/optimism/",
+            "/categories/cryptography/": "/categories/密码学/",
+            "/categories/raspi/": "/tags/raspberry-pi/",
+            "/categories/distribute-storage/": "/tags/distributed-storage/",
+            "/categories/grpc/": "/tags/grpc/",
+            "/categories/protocol/": "/tags/protobuf/",
+            "/categories/solidity/": "/tags/solidity/",
+            "/tags/share/": "/tags/file-sharing/",
+            "/tags/k8s/": "/tags/kubernetes/",
+            "/tags/raspi/": "/tags/raspberry-pi/",
+            "/tags/brew/": "/tags/homebrew/",
+            "/tags/explorer/": "/tags/block-explorer/",
+        }
+        for old, current in redirects.items():
+            with self.subTest(old=old):
+                alias = self.public / old.lstrip("/") / "index.html"
+                self.assertTrue(alias.is_file(), f"Missing legacy URL: {old}")
+                parser = HeadParser()
+                parser.feed(alias.read_text())
+                self.assertEqual([unquote(url) for url in parser.canonicals], [SITE + current])
+                self.assertRegex(alias.read_text(), r'http-equiv=[\"\']?refresh')
+                self.assertTrue((self.public / current.lstrip("/") / "index.html").is_file())
+                self.assertNotIn(SITE + old, self.pages)
+
+    def test_unfinished_posts_are_accessible_but_not_submitted_for_indexing(self):
+        paths = [
+            "/posts/brew/",
+            "/posts/ethereum/optimism/bedrock/op-sequencer-batch-submitter/",
+            "/posts/ethereum/optimism/bedrock/op-l2-output-submitter/",
+            "/posts/understanding-plonk/",
+        ]
+        for path in paths:
+            with self.subTest(path=path):
+                parser = HeadParser()
+                parser.feed((self.public / path.lstrip("/") / "index.html").read_text())
+                self.assertEqual(parser.meta.get("robots"), "noindex, follow")
+                self.assertEqual(parser.canonicals, [SITE + path])
+                self.assertNotIn(SITE + path, self.pages)
 
     def test_site_icons_are_small_and_present(self):
         # 图标和头像每页都加载，原图 2850px、4.7 MB 时首页移动端 LCP 4.1 s。
@@ -126,17 +176,18 @@ class SeoChecks(unittest.TestCase):
             with self.subTest(url=url):
                 items = [json.loads(block) for block in page.json_ld]
                 types = [item["@type"] for item in items]
-                if "/posts/" in url and url != f"{SITE}/posts/":
+                if "/posts/" in url and not url.endswith("/posts/"):
                     self.assertEqual(types, ["BlogPosting", "BreadcrumbList"])
                     article, breadcrumbs = items
                     self.assertEqual(article["url"], url)
                     self.assertTrue(article["author"]["url"].startswith("https://"))
                     self.assertTrue(article["datePublished"] and article["dateModified"])
                     trail = breadcrumbs["itemListElement"]
-                    self.assertEqual(trail[0]["item"], SITE + "/")
+                    expected_home = SITE + "/en/" if url.startswith(SITE + "/en/") else SITE + "/"
+                    self.assertEqual(trail[0]["item"], expected_home)
                     self.assertEqual(trail[-1]["name"], article["headline"])
                     self.assertEqual([item["position"] for item in trail], list(range(1, len(trail) + 1)))
-                elif url == SITE + "/":
+                elif url in (SITE + "/", SITE + "/en/"):
                     self.assertEqual(types, ["WebSite"])
 
     def test_list_pages_have_their_own_description(self):
@@ -160,8 +211,12 @@ class SeoChecks(unittest.TestCase):
         self.assertEqual(sorted(broken), [])
 
     def test_sitemap_pages_have_unique_titles(self):
-        titles = {}
-        for url in re.findall(r"<loc>([^<]+)</loc>", (self.public / "sitemap.xml").read_text()):
+        titles_by_lang = {"zh": {}, "en": {}}
+        for url in self.pages:
+            lang = "en" if url.startswith(SITE + "/en/") else "zh"
             html = (self.public / unquote(url.removeprefix(SITE + "/")) / "index.html").read_text()
-            titles.setdefault(re.search(r"<title>([^<]*)</title>", html).group(1), []).append(url)
-        self.assertEqual({title: urls for title, urls in titles.items() if len(urls) > 1}, {})
+            title = re.search(r"<title>([^<]*)</title>", html).group(1)
+            titles_by_lang[lang].setdefault(title, []).append(url)
+        for lang, titles in titles_by_lang.items():
+            with self.subTest(lang=lang):
+                self.assertEqual({title: urls for title, urls in titles.items() if len(urls) > 1}, {})
