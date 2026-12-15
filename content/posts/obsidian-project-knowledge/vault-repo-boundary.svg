@@ -26,11 +26,10 @@
   <text x="42" y="58" class="font-base group-title">私有 Obsidian Vault（不对外交付）</text>
 
   <!-- 节点 1：项目知识目录 -->
-  <rect x="42" y="88" width="372" height="162" rx="10" fill="#ffffff" stroke="#4f5d75" stroke-width="2"/>
-  <text x="228" y="132" text-anchor="middle" class="font-base box-title">projects/&lt;项目&gt;/</text>
-  <text x="228" y="168" text-anchor="middle" class="font-base box-body">项目知识 · 原始材料 · 工程日志</text>
-  <text x="228" y="198" text-anchor="middle" class="font-base box-body">AGENTS.md · .code-workspace</text>
-  <text x="228" y="228" text-anchor="middle" class="font-base box-body">（客户档案也作为独立项目治理）</text>
+  <rect x="42" y="96" width="372" height="146" rx="10" fill="#ffffff" stroke="#4f5d75" stroke-width="2"/>
+  <text x="228" y="142" text-anchor="middle" class="font-base box-title">projects/&lt;项目&gt;/</text>
+  <text x="228" y="178" text-anchor="middle" class="font-base box-body">项目知识 · 原始材料 · 工程日志</text>
+  <text x="228" y="210" text-anchor="middle" class="font-base box-body">AGENTS.md · .code-workspace</text>
 
   <!-- 节点 2：待提炼缓冲池（强调节点） -->
   <rect x="42" y="294" width="372" height="132" rx="10" fill="#f3e9e5" stroke="#eb6c36" stroke-width="2.5"/>
