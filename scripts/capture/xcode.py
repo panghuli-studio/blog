@@ -238,9 +238,8 @@ class Run:
         # a crash inside the simulator (MobileCal) otherwise puts a "quit unexpectedly" dialog over the shots
         subprocess.run(["defaults", "write", "com.apple.CrashReporter", "DialogType", "none"], check=True)
         subprocess.run(["open", app], check=True)
-        wait_for(lambda: json.loads(ax("cgwindows", "Xcode") or "[]"), 300, every=5, label="an Xcode window")
-        # the window can show minutes before Xcode answers accessibility (run 48876470361: over 120 s)
-        wait_for(lambda: windows(), 300, every=5, label="Xcode answering accessibility")
+        # The onboarding AXWindow existed while the CGWindowList filter stayed empty (run 49496191545).
+        wait_for(windows, 300, every=5, label="Xcode answering accessibility")
         time.sleep(3)
 
     def onboarding(self, s):

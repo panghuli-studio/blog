@@ -37,6 +37,18 @@ class SceneChecks(unittest.TestCase):
         with self.assertRaises(xcode.Failed):
             xcode.check({"id": "xcode/example", "steps": [{"do": "launch"}]})
 
+    def test_accessible_onboarding_window_does_not_need_cgwindow_match(self):
+        with tempfile.TemporaryDirectory() as d:
+            def ready(predicate, *args, **kwargs):
+                self.assertTrue(predicate(), "the accessible dialog must be accepted")
+            with patch.object(xcode.os.path, "expanduser", return_value=str(Path(d) / "macros.plist")), \
+                    patch.object(xcode.subprocess, "run"), \
+                    patch.object(xcode.subprocess, "check_output", return_value="/Applications/Xcode.app/Contents/Developer"), \
+                    patch.object(xcode, "ax", return_value="[]"), \
+                    patch.object(xcode, "windows", return_value=[{"title": "Xcode", "frame": {"x": 560, "y": 71, "w": 480, "h": 632}}]), \
+                    patch.object(xcode, "wait_for", side_effect=ready), patch.object(xcode.time, "sleep"):
+                xcode.Run(d).launch({})
+
     def test_failure_is_not_a_successful_capture_job(self):
         class NoUI:
             def __init__(self, out):
