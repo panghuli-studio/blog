@@ -37,6 +37,10 @@ sitemap:
 - `/cdn-cgi/l/email-protection` 为 Cloudflare 邮箱保护地址，当前 404 且带 `noindex, nofollow`，无需恢复成文章。
 - 订阅源无需作为搜索结果收录。未重新输出已停用的旧分类订阅源。
 
+## 跨平台图片路径检查
+
+Mac 的常见文件系统不区分大小写，但 GitHub Actions 和线上主机区分。图片检查逐段比对实际目录项名称，避免本地将错误大小写的引用误判为有效。2026-12-15 的远端检查发现 `Bedrock-components.png`、`ZKEVM-compatibility.png`、`ZKEVM-model.png` 与仓库小写文件名不符；本次修正源引用，并移除对应缺失文件基线。
+
 ## 发布后核验
 
 1. 复测新增别名能跳到正确目标，目标返回 200，规范网址正确。
