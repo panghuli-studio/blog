@@ -81,7 +81,7 @@ ZKEVM 分为三个部分：执行环境、证明电路和验证器合约。每�
 
    证明电路产生零知识证明，验证在执行环境中计算的交易的有效性。证明生成过程使用 pre-state、transaction inputs 和 post-state 信息作为输入来完成。之后，证明者获得了对特定状态转换有效性的简洁证明。
 
-   ![ZKEVM-model](images/ZKEVM-model.png)
+   ![ZKEVM-model](images/zkevm-model.png)
 
    换个角度来说，计算的本质是通过给定的输入可以得到确定的输出。交易的执行实际上就是输入经过函数处理生成输出的过程，zkp 就是为了证明函数执行的正确性。zk 电路可以理解为是对合约代码的转译，evm 将合约代码转译成字节码，zk 电路就是将合约代码转译成便于生成零知识证明的另外一种语言，然后通过相关的密码学算法就可以生成证明，验证函数执行的正确性。zk 电路类似汇编，但是更具有数学特性，称为代数电路，它只能包含加法、乘法和一些基本的门操作。
 
@@ -110,7 +110,7 @@ ZKEVM 操作码是用于在 EVM 兼容的 ZK-rollup 中执行程序的低级机�
 
 虽然这种方法通常比第一种方法更容易实施，但它也有缺点。例如，开发者可能无法访问现有的以太坊基础设施和资源。
 
-![ZKEVM-compatibility](images/ZKEVM-compatibility.png)
+![ZKEVM-compatibility](images/zkevm-compatibility.png)
 
 ## 构建 ZKEVM 有什么困难？
 

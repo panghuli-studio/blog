@@ -59,6 +59,12 @@ class PostImageChecks(unittest.TestCase):
         self.assertEqual(self.markdown("![流程](missing.png)"), ["图片文件不存在"])
         self.assertEqual(self.markdown("![流程](flow.svg)", name="other.md"), ["图片不在页面包内"])
 
+    def test_image_paths_match_filename_and_directory_case(self):
+        self.assertEqual(self.markdown("![流程](Flow.svg)"), ["图片文件不存在"])
+        self.assertEqual(self.markdown("![界面](Screenshots/ui.png)"), ["图片文件不存在"])
+        self.assertEqual(self.markdown("![界面](screenshots/UI.png)"), ["图片文件不存在"])
+        self.assertEqual(self.markdown("![流程](screenshots/../flow.svg)"), [])
+
     def test_alt_must_be_chinese(self):
         self.assertEqual(self.markdown("![](flow.svg)"), ["缺少替代文字"])
         self.assertEqual(self.markdown("![flow chart](flow.svg)"), ["替代文字不是中文"])

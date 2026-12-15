@@ -9,6 +9,9 @@ license:
 hidden: false
 comments: true
 draft: false
+robots: "noindex, follow"
+sitemap:
+  disable: true
 categories: ["以太坊"]
 tags: ["optimism", "bedrock", "output-submitter"]
 ---
