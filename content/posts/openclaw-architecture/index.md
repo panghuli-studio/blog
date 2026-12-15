@@ -200,7 +200,7 @@ OpenClaw 默认使用**嵌入式（Embedded）Agent 运行时**，意思是把�
 
 简言之，`Embedded Agent Runner` 负责**把一轮对话所需的全部上下文准备好、出错时换模型重试、结束后落盘**；`@openclaw/agent-core` 只负责**在单次尝试内把大模型推理与工具调用循环跑完**。
 
-与之相对，OpenClaw 也支持两类**非嵌入（外部进程）**运行时：
+与之相对，OpenClaw 也支持两类**非嵌入**（外部进程）运行时：
 
 - **CLI 后端运行器**（[`src/agents/cli-runner/execute.ts`](https://github.com/openclaw/openclaw/blob/v2026.11.10/src/agents/cli-runner/execute.ts#L1-L90)）：当模型后端配置为外部命令行代理（如 Claude CLI）时，[`runEmbeddedAgent`](https://github.com/openclaw/openclaw/blob/v2026.11.10/src/agents/embedded-agent-runner/run-orchestrator.ts#L254) 会通过 `runEmbeddedAgentViaCliBackendIfEligible` 分流出去，派生外部 CLI 子进程完成整轮推理与工具调用，Gateway 只负责传递提示词、接收流式输出与记录用量。
 - **ACP 外部代理**（`src/agents/acp-spawn.ts`）：通过 Agent Client Protocol（ACP）启动并驱动外部独立智能体进程。
