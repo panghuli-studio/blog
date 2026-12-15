@@ -35,6 +35,9 @@ def main(scenes_path: str, ids: str, out: str, script_path: str = "") -> int:
         else:
             entry["files"] = [p for p in got["files"] if os.path.isfile(os.path.join(out, p))]
             entry["status"] = got["status"]
+            if entry["status"] == "ok" and (not entry["files"] or len(entry["files"]) != len(got["files"])):
+                entry["status"] = "failed"
+                entry["error"] = "capture result has missing files"
             if got.get("error"):
                 entry["error"] = got["error"]
         scenes.append(entry)
@@ -45,7 +48,7 @@ def main(scenes_path: str, ids: str, out: str, script_path: str = "") -> int:
                 "scenes": scenes}
     with open(os.path.join(out, "manifest.json"), "w") as f:
         json.dump(manifest, f, ensure_ascii=False, indent=1)
-    return 0
+    return int(not scenes or any(s["status"] != "ok" for s in scenes))
 
 
 if __name__ == "__main__":

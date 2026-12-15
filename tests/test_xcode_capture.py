@@ -53,3 +53,36 @@ class SceneChecks(unittest.TestCase):
             result = json.loads((root / "xcode/results.json").read_text())[0]
             self.assertEqual(result["status"], "failed")
             self.assertEqual(result["files"], [])
+
+
+class RequestChecks(unittest.TestCase):
+    def test_unknown_unsupported_and_empty_requests_fail_without_ui(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            scenes = root / "scenes.json"
+            scenes.write_text(json.dumps({"scenes": []}))
+            for ids in ("web/unknown", " xcode/unknown", "xcode/unknown", " , "):
+                with self.subTest(ids=ids), patch.object(xcode, "Run") as ui:
+                    self.assertEqual(xcode.main(str(scenes), ids, d), 1)
+                    ui.assert_not_called()
+
+    def test_failed_or_missing_manifest_results_fail_the_job(self):
+        spec = importlib.util.spec_from_file_location("capture_manifest", ROOT / "scripts/capture/manifest.py")
+        manifest = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(manifest)
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            scenes = root / "scenes.json"
+            scenes.write_text(json.dumps({"scenes": [{"id": "xcode/example"}]}))
+            for ids in ("web/unknown", " xcode/unknown", "xcode/example", ""):
+                with self.subTest(ids=ids):
+                    self.assertEqual(manifest.main(str(scenes), ids, d), 1)
+                    self.assertTrue((root / "manifest.json").is_file())
+            (root / "xcode").mkdir()
+            (root / "xcode/results.json").write_text(json.dumps([
+                {"id": "xcode/example", "status": "ok", "files": ["xcode/missing.png"]}]))
+            self.assertEqual(manifest.main(str(scenes), "xcode/example", d), 1)
+            (root / "xcode/result.png").write_bytes(b"fixture")
+            (root / "xcode/results.json").write_text(json.dumps([
+                {"id": "xcode/example", "status": "ok", "files": ["xcode/result.png"]}]))
+            self.assertEqual(manifest.main(str(scenes), " xcode/example", d), 0)

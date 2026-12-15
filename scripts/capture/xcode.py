@@ -656,13 +656,17 @@ def main(scenes_path: str, ids: str, out: str, script_path: str = "") -> int:
             # inline scenes (superagent's marketing_capture) are Xcode scenes only
             listed.update({s["id"]: s for s in json.load(f)["scenes"] if str(s.get("id", "")).startswith("xcode/")})
     results = []
-    for sid in [i for i in ids.split(",") if i.startswith("xcode/")]:
+    os.makedirs(os.path.join(out, "xcode"), exist_ok=True)
+    for sid in dict.fromkeys(i.strip() for i in ids.split(",") if i.strip()):
         scene = listed.get(sid)
-        run = Run(out)
+        run = None
         try:
+            if not sid.startswith("xcode/"):
+                raise Failed("unsupported capture platform")
             if scene is None:
                 raise Failed("unknown scene")
             check(scene)
+            run = Run(out)
             for s in scene["steps"]:
                 print(f"{sid}: {json.dumps({k: v for k, v in s.items() if k != 'content'}, ensure_ascii=False)}", flush=True)
                 getattr(Run, s["do"])(run, s)
@@ -675,12 +679,13 @@ def main(scenes_path: str, ids: str, out: str, script_path: str = "") -> int:
                             run.boot(later["device"])
             results.append({"id": sid, "status": "ok", "files": run.files})
         except Exception as e:  # noqa: BLE001 - every failure is reported in results.json
-            run.debug("failed")
-            results.append({"id": sid, "status": "failed", "files": run.files, "error": str(e)[:500]})
+            if run is not None:
+                run.debug("failed")
+            results.append({"id": sid, "status": "failed", "files": run.files if run else [], "error": str(e)[:500]})
             print(f"{sid}: failed: {e}", flush=True)
     with open(os.path.join(out, "xcode", "results.json"), "w") as f:
         json.dump(results, f, ensure_ascii=False, indent=1)
-    return int(any(r["status"] != "ok" for r in results))
+    return int(not results or any(r["status"] != "ok" for r in results))
 
 
 if __name__ == "__main__":
