@@ -35,8 +35,7 @@ content/posts/ethereum/optimism/bedrock/overview/components.svg	SVG 颜色不在
 content/posts/ethereum/optimism/bedrock/overview/components.svg	SVG 颜色不在 style.json 色板	#fff2cc
 content/posts/ethereum/optimism/bedrock/overview/components.svg	SVG 颜色不在 style.json 色板	rgb(0, 0, 0)
 content/posts/ethereum/optimism/bedrock/overview/components.svg	SVG 颜色不在 style.json 色板	rgb(255, 255, 255)
-content/posts/ethereum/optimism/bedrock/overview/index.md	图片文件不存在	Bedrock-components.png
-content/posts/ethereum/optimism/bedrock/overview/index.md	替代文字不是中文	Bedrock-components.png
+content/posts/ethereum/optimism/bedrock/overview/index.md	替代文字不是中文	bedrock-components.png
 content/posts/ethereum/optimism/bedrock/overview/index.md	替代文字不是中文	components.png
 content/posts/ethereum/optimism/bedrock/overview/index.md	替代文字不是中文	propagation.png
 content/posts/ethereum/optimism/bedrock/overview/index.md	替代文字不是中文	sequencer-block-gen.png
@@ -192,10 +191,8 @@ content/posts/ethereum/verify-contract/index.md	替代文字不是中文	https:/
 content/posts/ethereum/zkevm/images/evm-execution-model.png	位图宽度小于 1600px	968
 content/posts/ethereum/zkevm/images/zkevm-compatibility.png	位图宽度小于 1600px	937
 content/posts/ethereum/zkevm/images/zkevm-model.png	位图宽度小于 1600px	902
-content/posts/ethereum/zkevm/index.md	图片文件不存在	images/ZKEVM-compatibility.png
-content/posts/ethereum/zkevm/index.md	图片文件不存在	images/ZKEVM-model.png
-content/posts/ethereum/zkevm/index.md	替代文字不是中文	images/ZKEVM-compatibility.png
-content/posts/ethereum/zkevm/index.md	替代文字不是中文	images/ZKEVM-model.png
+content/posts/ethereum/zkevm/index.md	替代文字不是中文	images/zkevm-compatibility.png
+content/posts/ethereum/zkevm/index.md	替代文字不是中文	images/zkevm-model.png
 content/posts/ethereum/zkp/images/proof-system.jpeg	位图宽度小于 1600px	797
 content/posts/ethereum/zkp/images/stark-vs-snark.jpeg	位图宽度小于 1600px	1010
 content/posts/ethereum/zkp/images/zksnark.png	位图宽度小于 1600px	1172
