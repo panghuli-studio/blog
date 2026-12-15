@@ -47,6 +47,15 @@ def images_in(text):
         yield attributes.get("src", ""), attributes.get("alt", "")
 
 
+def bundle_file_exists(bundle, target):
+    current = bundle
+    for part in Path(target).parts:
+        if part != ".." and part not in {entry.name for entry in current.iterdir()}:
+            return False
+        current /= part
+    return current.is_file()
+
+
 def check_markdown(file):
     bundle = file.parent if file.name == "index.md" else None
     for src, alt in images_in(file.read_text(encoding="utf-8")):
@@ -62,7 +71,7 @@ def check_markdown(file):
             yield "图片不在页面包内", src
         elif not (bundle / target).resolve().is_relative_to(bundle.resolve()):
             yield "图片不在页面包内", src
-        elif not (bundle / target).is_file():
+        elif not (bundle / target).is_file() or not bundle_file_exists(bundle, target):
             yield "图片文件不存在", src
 
 
