@@ -16,20 +16,20 @@ header:
   desktop_mode: sticky
   mobile_mode: auto
   title:
-    name: phenix3443
+    name: 探索世界，永无止境
 
 footer:
   enable: true
   since: "2016"
   powered:
-    enable: false
+    enable: true
 
 home:
   profile:
     enable: true
     avatar_url: /images/profile.webp
-    title: phenix3443's blog
-    subtitle: Gopher, Full Stack Engineer.
+    title: phenix3443
+    subtitle: 换个角度看世界
     social: true
     typeit: false
     contribution: true
@@ -41,6 +41,9 @@ home:
 
 social:
   GitHub: phenix3443
+  Telegram: phenix3443
+  Reddit: phenix3443
+  Email: phenix3443@gmail.com
   RSS: true
 
 search:
@@ -60,16 +63,34 @@ math:
   enable: false
 
 comment:
-  enable: false
+  enable: true
+  giscus:
+    enable: true
+    origin: https://giscus.app
+    repo: panghuli-studio/blog
+    repoId: R_kgDON6yq7w
+    category: Announcements
+    categoryId: DIC_kwDON6yq784DNRRk
+    mapping: pathname
+    strict: "0"
+    reactionsEnabled: "1"
+    emitMetadata: "0"
+    inputPosition: bottom
+    lang: zh-CN
+    lightTheme: light
+    darkTheme: dark
+    lazyLoad: true
 
 share:
   enable: false
 
 reward:
-  enable: false
+  enable: true
+  comment: 如果觉得文章有帮助，欢迎赞赏支持
   ways:
     alipay: /images/reward/alipay.webp
     wechatpay: /images/reward/wechat.webp
+  github_sponsors: https://github.com/sponsors/panghuli-studio
 
 cookieconsent:
   enable: false
@@ -87,11 +108,17 @@ contribution:
   enable: true
   max_years: 0
 
+tag_cloud:
+  enable: true
+  min: 14
+  max: 34
+  peak_count: 10
+  orderby: name
+
 visitor_statistics:
   enable: true
-  source: https://cdn.busuanzi.cc/busuanzi/3.6.9/busuanzi.min.js
+  source: /api/visitor-stats
 
 custom_partials:
-  profile: [custom/visitor-stats.html]
-  footer: [custom/visitor-stats-footer.html]
-  assets: [custom/visitor-stats-assets.html, custom/figure-viewer-assets.html]
+  menu_desktop: [custom/header-stats.html]
+  assets: [custom/visitor-stats-assets.html, custom/figure-viewer-assets.html, custom/science-cosmos-assets.html]

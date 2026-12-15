@@ -5,6 +5,9 @@ slug: understanding-plonk
 date: 2023-09-08T10:51:16+08:00
 featured: false
 draft: false
+robots: "noindex, follow"
+sitemap:
+  disable: true
 comment: true
 toc: true
 reward: true
