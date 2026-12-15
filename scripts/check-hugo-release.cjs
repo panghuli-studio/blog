@@ -43,7 +43,7 @@ module.exports = async ({ github, context, core, currentVersion }) => {
       '更新时请同步检查：',
       '',
       '- `.hugo-version` 中的版本（构建和版本提醒共用）。',
-      '- `README.md` 和 `CLAUDE.md` 中的版本说明。',
+      '- `README.md` 和 `AGENTS.md` 中的版本说明。',
       '- `tests/test_project.py` 中的版本一致性检查。',
       '',
       '更新后运行 `make check` 和 `npm test`，确认 FixIt 主题兼容。',

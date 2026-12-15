@@ -49,4 +49,4 @@ class ProjectChecks(unittest.TestCase):
         version = (ROOT / ".hugo-version").read_text().strip()
         self.assertEqual(version, "0.170.1")
         self.assertIn(f"Hugo：{version}", (ROOT / "README.md").read_text())
-        self.assertIn(f"Hugo {version}", (ROOT / "CLAUDE.md").read_text())
+        self.assertIn(f"Hugo {version}", (ROOT / "AGENTS.md").read_text())
