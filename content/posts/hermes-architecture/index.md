@@ -98,7 +98,7 @@ Hermes 把真正干活的大脑（`run_agent.py:AIAgent`，[`run_agent.py`](http
 - **工作与个人 / 不同客户隔离**：不同项目使用独立的 API 密钥、审批严格度与长期记忆，防止跨项目信息泄露；
 - **低成本克隆实验**：克隆已有 Profile 测试新模型或新提示词时，系统会自动排除运行态锁文件、历史库和定时任务目录（避免同一任务双跑），试错后可直接整目录删除。
 
-在实现上，[`hermes_constants.py`](https://github.com/NousResearch/hermes-agent/blob/v1.0.0/hermes_constants.py#L31-L217) 通过**线程/协程局部 `ContextVar`（`hermes_scope`）→ `HERMES_HOME` 环境变量 → 平台默认目录（POSIX `~/.hermes`）**的优先级解析路径，不污染进程级全局环境变量。这也支撑了 **多 Profile 多路复用（`gateway.multiplex_profiles`）**：
+在实现上，[`hermes_constants.py`](https://github.com/NousResearch/hermes-agent/blob/v1.0.0/hermes_constants.py#L31-L217) 通过**线程/协程局部 `ContextVar`（`hermes_scope`）→ `HERMES_HOME` 环境变量 → 平台默认目录**（POSIX `~/.hermes`）的优先级解析路径，不污染进程级全局环境变量。这也支撑了 **多 Profile 多路复用（`gateway.multiplex_profiles`）**：
 
 - **含义**：常规模式下 1 个 Gateway 进程只服务 1 个 Profile，有 5 个档案就要常驻 5 个 Python 进程；开启多路复用后，**只跑 1 个 Gateway 进程即可同时托管所有命名 Profile**。每条入站消息（按 `source.profile`）或 API 请求（按 `/p/<profile>/...` 路径前缀）在执行时通过 `ContextVar` 动态绑定对应 Profile 的 `HERMES_HOME`，读取各自独立的配置、白名单、记忆、技能和 `state.db`，互不串味。
 - **使用场景**：适合在内存有限的单台服务器或个人电脑上同时运行多个角色助理（省去多份 Python 进程常驻内存），或用一个统一 API 端口按路径分发不同角色，并支持进程内低开销跨 Profile 唤醒。需要注意的是，多路复用属于**进程内逻辑隔离**，若需要操作系统级强安全隔离，仍应分进程或分沙箱部署。
@@ -189,7 +189,7 @@ sequenceDiagram
 
 ### 5.2 统一终端执行抽象（`terminal_backends/`）
 
-所有终端执行后端继承自 [`BaseEnvironment`](https://github.com/NousResearch/hermes-agent/blob/v1.0.0/terminal_backends/environment.py#L1-L120)，采用**按次派生（spawn-per-call）**模型：每次命令启动全新的 `bash -c` 进程，初始化时抓取环境变量、函数与别名快照并在后续调用前重新加载，工作目录通过带内标记（远端）或临时文件（本地）持久化。当父代理与 `delegate_task` 子代理共享同一个沙箱时，通过 `ContextVar`（`_shell_state_chain`）隔离各自的 shell 状态。
+所有终端执行后端继承自 [`BaseEnvironment`](https://github.com/NousResearch/hermes-agent/blob/v1.0.0/terminal_backends/environment.py#L1-L120)，采用**按次派生**（spawn-per-call）模型：每次命令启动全新的 `bash -c` 进程，初始化时抓取环境变量、函数与别名快照并在后续调用前重新加载，工作目录通过带内标记（远端）或临时文件（本地）持久化。当父代理与 `delegate_task` 子代理共享同一个沙箱时，通过 `ContextVar`（`_shell_state_chain`）隔离各自的 shell 状态。
 
 工厂 [`terminal_backends/backends.py`](https://github.com/NousResearch/hermes-agent/blob/v1.0.0/terminal_backends/backends.py#L138-L307) 支持 8 类执行环境：`local`、`docker`（含安全参数、网络开关与孤儿容器清理）、`modal`（直连与托管网关）、`daytona`、`vercel_sandbox`、`ssh`、`device` 以及插件注册的自定义终端后端。底层严格区分“命令非零退出”与“基础设施失联（`EnvironmentConnectionError`）”，失联时不缓存坏实例以便自动重连。
 
@@ -225,7 +225,7 @@ Hermes 把“越用越聪明”拆解为四层相互配合的机制：
 
 - **子代理委派（`delegate_task`）**（[`tools/delegate_task_tool.py`](https://github.com/NousResearch/hermes-agent/blob/v1.0.0/tools/delegate_task_tool.py#L1-L140)）：用于把复杂任务拆给多个隔离子代理处理，核心解决三个问题——**并行提速**（同时调研多个代码库或网页）、**上下文隔离**（把会产生大量中间噪音的探索留在子代理里消化，只把精炼结论带回主会话，防止主上下文被撑爆）以及**权限收窄**（受最大并发数与最大嵌套深度限制，子代理默认禁用记忆、提问与定时任务）。交互会话中默认后台异步执行并在父代理两轮之间回注结果；一次性任务中则同步等待返回。
 - **Cron 调度器**（[`cron/scheduler.py`](https://github.com/NousResearch/hermes-agent/blob/v1.0.0/cron/scheduler.py#L1-L140)）：任务按 Profile 存储在 `~/.hermes/cron/jobs.json`，由后台线程每 60 秒轮询一次，借助跨进程文件锁 `~/.hermes/cron/.tick.lock` 保证单活执行；支持固定模型路由（不借用全局回退链）与连续失败告警。
-- **四级插件系统与 MCP 生态集成**（[`hermes_cli/plugins.py`](https://github.com/NousResearch/hermes-agent/blob/v1.0.0/hermes_cli/plugins.py#L1-L100)、[`tools/mcp/manager.py`](https://github.com/NousResearch/hermes-agent/blob/v1.0.0/tools/mcp/manager.py#L1-L100)）：插件按“内置 → 用户目录 → 项目目录（需显式开启）→ pip entry points”四级加载，可注册工具、钩子、斜杠命令、提示词区块及各类 Provider。**模型上下文协议（MCP）**相当于智能体世界的通用外设接口标准：任何外部系统（数据库、GitHub、监控、文档、浏览器等）只需提供一个标准 MCP Server，即可被 Hermes 即插即用，不必为每个框架重复写适配插件。`MCPManager` 按 Profile 隔离连接池与凭据作用域，支持并发发现、指数退避冷却与熔断器保护，并配合 BM25 延迟发现防止大量远端工具撑爆上下文。
+- **四级插件系统与 MCP 生态集成**（[`hermes_cli/plugins.py`](https://github.com/NousResearch/hermes-agent/blob/v1.0.0/hermes_cli/plugins.py#L1-L100)、[`tools/mcp/manager.py`](https://github.com/NousResearch/hermes-agent/blob/v1.0.0/tools/mcp/manager.py#L1-L100)）：插件按“内置 → 用户目录 → 项目目录（需显式开启）→ pip entry points”四级加载，可注册工具、钩子、斜杠命令、提示词区块及各类 Provider。**模型上下文协议**（MCP）相当于智能体世界的通用外设接口标准：任何外部系统（数据库、GitHub、监控、文档、浏览器等）只需提供一个标准 MCP Server，即可被 Hermes 即插即用，不必为每个框架重复写适配插件。`MCPManager` 按 Profile 隔离连接池与凭据作用域，支持并发发现、指数退避冷却与熔断器保护，并配合 BM25 延迟发现防止大量远端工具撑爆上下文。
 
 ## 八、安全与权限模型
 
