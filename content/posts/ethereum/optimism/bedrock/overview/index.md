@@ -57,7 +57,7 @@ tags: ["optimism", "bedrock", "rollup", "architecture"]
 
   将 L2 output commitments 提交到 L2OutputOracle 的后台进程。
 
-![Bedrock-components](Bedrock-components.png)
+![Bedrock-components](bedrock-components.png)
 
 ### 交易/块传播
 
