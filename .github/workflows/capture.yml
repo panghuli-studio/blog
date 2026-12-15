@@ -36,6 +36,8 @@ jobs:
       SCRIPT: ${{ inputs.script }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
@@ -48,8 +50,10 @@ jobs:
           echo "accessibility trusted: $("$RUNNER_TEMP/ax" trusted)"
           export AX_BIN="$RUNNER_TEMP/ax"
           if [ -n "$SCRIPT" ]; then printf '%s' "$SCRIPT"; else echo '{"scenes": []}'; fi > "$RUNNER_TEMP/script.json"
-          CAPTURE_DEBUG="$RUNNER_TEMP/debug" python scripts/capture/xcode.py capture/scenes.json "$SCENES" "$RUNNER_TEMP/out" "$RUNNER_TEMP/script.json"
+          capture_status=0
+          CAPTURE_DEBUG="$RUNNER_TEMP/debug" python scripts/capture/xcode.py capture/scenes.json "$SCENES" "$RUNNER_TEMP/out" "$RUNNER_TEMP/script.json" || capture_status=$?
           python scripts/capture/manifest.py capture/scenes.json "$SCENES" "$RUNNER_TEMP/out" "$RUNNER_TEMP/script.json"
+          exit "$capture_status"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

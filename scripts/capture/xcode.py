@@ -541,7 +541,17 @@ class Run:
         self.debug(s.get("name", "dump"))
 
 
-STEPS = {n for n in dir(Run) if not n.startswith("_") and n not in ("debug", "region")}
+STEP_KEYS = {
+    "launch": (set(), set()), "onboarding": (set(), set()), "new_project": (set(), set()),
+    "template": ({"platform", "template"}, set()), "next": (set(), set()),
+    "fill": (set(), {"fields", "choices"}), "save": (set(), set()),
+    "select": ({"item"}, set()), "edit": ({"file", "content"}, set()),
+    "toggle": ({"area"}, set()), "destinations": (set(), set()),
+    "destination": ({"device"}, set()), "run": (set(), set()), "stop": (set(), set()),
+    "tap": ({"label"}, {"times"}), "pause": ({"s"}, set()),
+    "shot": ({"name"}, {"of", "marks"}), "dump": ({"name"}, set()),
+}
+STEPS = set(STEP_KEYS)
 
 
 def annotate(path: str, marks: list[dict]) -> None:
@@ -567,18 +577,75 @@ def annotate(path: str, marks: list[dict]) -> None:
 
 
 def check(scene: dict) -> None:
-    if not isinstance(scene.get("steps"), list) or not scene["steps"]:
-        raise Failed("a scene needs steps")
-    for s in scene["steps"]:
-        if s.get("do") not in STEPS:
-            raise Failed(f"unknown step {s.get('do')!r}")
-        if "name" in s and not NAME.match(s["name"]):
-            raise Failed(f"bad name {s['name']!r}")
-        for v in list(s.get("fields", {}).values()) + list(s.get("choices", {}).values()):
-            if not isinstance(v, str) or not FIELD.match(v):
-                raise Failed(f"bad field value {v!r}")
-        if s["do"] == "edit" and not (FILE.match(s.get("file", "")) and isinstance(s.get("content"), str)):
-            raise Failed(f"bad file {s.get('file')!r}")
+    if not isinstance(scene, dict) or not re.fullmatch(r"xcode/[a-z0-9-]+", str(scene.get("id", ""))):
+        raise Failed("a scene needs an xcode/name id")
+    steps = scene.get("steps")
+    if not isinstance(steps, list) or not 0 < len(steps) <= 80:
+        raise Failed("a scene needs 1 to 80 steps")
+    if len(json.dumps(scene).encode()) > 60000:
+        raise Failed("scene exceeds the dispatch payload limit")
+    shots = set()
+    for s in steps:
+        rule = STEP_KEYS.get(s.get("do")) if isinstance(s, dict) else None
+        if rule is None:
+            raise Failed("unknown step")
+        need, may = rule
+        if not need <= set(s) - {"do"} <= need | may:
+            raise Failed(f"bad keys for {s['do']}")
+        for key, allowed in (("fields", {"Product Name", "Organization Identifier"}),
+                             ("choices", {"Interface", "Language", "Testing System", "Storage"})):
+            values = s.get(key, {})
+            if not isinstance(values, dict) or not set(values) <= allowed or any(
+                    not isinstance(v, str) or not FIELD.fullmatch(v) for v in values.values()):
+                raise Failed(f"bad {key}")
+        project = s.get("fields", {}).get("Product Name")
+        if project is not None and not re.fullmatch(r"[A-Za-z][A-Za-z0-9 _-]{0,59}", project):
+            raise Failed("bad project name")
+        if s["do"] == "edit" and (not isinstance(s["file"], str) or not FILE.fullmatch(s["file"])
+                                   or not isinstance(s["content"], str) or len(s["content"]) > 20000):
+            raise Failed("bad Swift file or content")
+        if s["do"] == "pause" and (type(s["s"]) is not int or not 0 <= s["s"] <= 30):
+            raise Failed("bad pause")
+        if s["do"] == "tap" and (not isinstance(s["label"], str) or not s["label"].isprintable()
+                                  or not 0 < len(s["label"]) <= 40 or type(s.get("times", 1)) is not int
+                                  or not 1 <= s.get("times", 1) <= 10):
+            raise Failed("bad tap")
+        if s["do"] == "toggle" and s["area"] not in ("debug", "canvas"):
+            raise Failed("bad panel")
+        if s["do"] == "template" and s["platform"] not in {"iOS", "macOS", "Multiplatform", "watchOS", "tvOS", "visionOS"}:
+            raise Failed("bad platform")
+        for key in ("template", "item", "device"):
+            if key in s and (not isinstance(s[key], str) or not re.fullmatch(r"[A-Za-z0-9 ._()-]{1,60}", s[key])):
+                raise Failed(f"bad {key}")
+        if "name" in s and (not isinstance(s["name"], str) or not NAME.fullmatch(s["name"])):
+            raise Failed("bad output name")
+        if s["do"] == "shot":
+            name = s["name"]
+            if not isinstance(name, str) or not NAME.fullmatch(name) or name in shots:
+                raise Failed("bad or duplicate shot name")
+            shots.add(name)
+            if s.get("of", "window") not in {"window", "dialog", "screen", "apps", "simulator"}:
+                raise Failed("bad shot target")
+            marks = s.get("marks", [])
+            if not isinstance(marks, list) or len(marks) > 8:
+                raise Failed("bad marks")
+            for m in marks:
+                if not isinstance(m, dict) or set(m) - {"label", "pad", "depth", "role", "text", "frame"}:
+                    raise Failed("bad mark keys")
+                if "frame" in m:
+                    f = m["frame"]
+                    if (set(m) & {"role", "text"} or not isinstance(f, dict) or set(f) != {"x", "y", "w", "h"}
+                            or any(type(v) is not int or not 0 <= v <= 4000 for v in f.values())):
+                        raise Failed("bad mark frame")
+                elif not isinstance(m.get("role"), str) or not re.fullmatch(r"AX[A-Za-z]+", m["role"]) or not isinstance(m.get("text"), str) or not 0 < len(m["text"]) <= 80:
+                    raise Failed("bad mark target")
+                if any(k in m and (type(m[k]) is not int or not lo <= m[k] <= hi)
+                       for k, lo, hi in (("pad", 0, 40), ("depth", 1, 30))):
+                    raise Failed("bad mark bounds")
+                if "label" in m and (not isinstance(m["label"], str) or not 0 < len(m["label"]) <= 3 or not m["label"].isprintable()):
+                    raise Failed("bad mark label")
+    if not shots:
+        raise Failed("a scene needs a shot")
 
 
 def main(scenes_path: str, ids: str, out: str, script_path: str = "") -> int:
@@ -613,7 +680,7 @@ def main(scenes_path: str, ids: str, out: str, script_path: str = "") -> int:
             print(f"{sid}: failed: {e}", flush=True)
     with open(os.path.join(out, "xcode", "results.json"), "w") as f:
         json.dump(results, f, ensure_ascii=False, indent=1)
-    return 0
+    return int(any(r["status"] != "ok" for r in results))
 
 
 if __name__ == "__main__":
