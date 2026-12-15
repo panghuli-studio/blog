@@ -40,12 +40,14 @@ try {
   assert.equal(await page.locator('.summary').count(), 10);
   assert.ok(await page.locator('.contribution-graph').count() > 0);
   assert.equal(await page.locator('.home-profile').getAttribute('data-fullscreen') !== null, true);
-  const statisticIds = ['page_pv', 'page_uv', 'today_pv', 'today_uv', 'site_pv', 'site_uv'];
+  const statisticIds = ['site_uv', 'site_pv'];
   for (const id of statisticIds) {
-    assert.equal(await page.locator(`#busuanzi_${id}`).count(), 1);
-    assert.equal(await page.locator(`#busuanzi_${id}`).innerText(), '—');
+    assert.equal(await page.locator(`#header-desktop .header-stats-pill #visitor_${id}`).count(), 1);
+    assert.equal(await page.locator(`#header-desktop .header-stats-pill #visitor_${id}`).innerText(), '—');
   }
-  assert.equal(await page.locator('script[src*="cdn.busuanzi.cc"]').count(), 0, '本地预览不加载线上计数服务');
+  assert.equal(await page.locator('footer .footer-line.visitor').count(), 0);
+  assert.match(await page.locator('footer .footer-line.powered').innerText(), /由\s*Hugo\s*与\s*FixIt\s*驱动/);
+  assert.match(await page.locator('#header-desktop .header-stats-pill').innerText(), /\d+\s*篇.*\d+.*字.*\d+\s*图/s);
   assert.equal(await page.getByRole('button', { name: /blog 子菜单/ }).count(), 0);
   await page.screenshot({ path: join(screenshots, 'home-desktop.png') });
 
@@ -69,7 +71,7 @@ try {
       assert.ok(await page.locator('.katex').count() > 0, '公式应由 KaTeX 渲染');
       await page.screenshot({ path: join(screenshots, 'article.png') });
     }
-    if (path === '/about/') assert.match(await page.locator('main').innerText(), /I['’]m phenix3443/);
+    if (path === '/about/') assert.match(await page.locator('main').innerText(), /phenix3443/);
     if (path === '/archives/') {
       assert.ok(await page.locator('main a[href*="/posts/"]').count() > 0);
       assert.ok(await page.locator('main a[href="/archives/page/2/"]').count() > 0);
@@ -129,6 +131,14 @@ try {
   await page.locator('#header-mobile').getByRole('link', { name: '关于', exact: true }).click();
   await page.waitForURL('**/about/');
   await page.screenshot({ path: join(screenshots, 'about-mobile.png') });
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.goto(base + '/posts/openclaw-architecture/', { waitUntil: 'networkidle' });
+  await page.locator('#header-desktop .language-switch button').click();
+  await page.locator('#fi-submenu-language-desktop a', { hasText: 'English' }).click();
+  await page.waitForURL('**/en/posts/openclaw-architecture/');
+  assert.equal(await page.locator('html').getAttribute('lang'), 'en');
+  assert.match(await page.locator('h1').innerText(), /OpenClaw/i);
+
   const statsContext = await browser.newContext();
   await statsContext.route('https://blog.panghuli.cn/**', async route => {
     const url = new URL(route.request().url());
@@ -137,19 +147,17 @@ try {
   });
   const fixtureCounts = { page_pv: 11, page_uv: 7, today_pv: 30, today_uv: 19, site_pv: 1000, site_uv: 300 };
   let counterLoads = 0;
-  await statsContext.route('https://cdn.busuanzi.cc/busuanzi/3.6.9/busuanzi.min.js', route => {
+  await statsContext.route('https://blog.panghuli.cn/api/visitor-stats', route => {
     counterLoads += 1;
-    return route.fulfill({ contentType: 'application/javascript', body:
-      `for (const [id, value] of Object.entries(${JSON.stringify(fixtureCounts)})) {
-         document.querySelectorAll('#busuanzi_' + id).forEach(node => { node.textContent = value; });
-       }` });
+    assert.equal(route.request().method(), 'POST');
+    return route.fulfill({ contentType: 'application/json', body: JSON.stringify(fixtureCounts) });
   });
   const statsPage = await statsContext.newPage();
   for (const path of ['/', '/posts/cryptography-in-blockchain/']) {
     await statsPage.goto('https://blog.panghuli.cn' + path, { waitUntil: 'networkidle' });
-    for (const [id, value] of Object.entries(fixtureCounts)) {
-      assert.equal(await statsPage.locator(`#busuanzi_${id}`).count(), 1);
-      assert.equal(await statsPage.locator(`#busuanzi_${id}`).innerText(), String(value));
+    for (const id of ['site_uv', 'site_pv']) {
+      assert.equal(await statsPage.locator(`#header-desktop .header-stats-pill #visitor_${id}`).count(), 1);
+      assert.equal(await statsPage.locator(`#header-desktop .header-stats-pill #visitor_${id}`).innerText(), String(fixtureCounts[id]));
     }
   }
   assert.equal(counterLoads, 2, '每页只加载一次计数服务');

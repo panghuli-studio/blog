@@ -7,6 +7,6 @@
 - 文章列表为原生的最近更新区及年份分组列表。
 - 标志、书法字、头像、口号与插画不属于本站素材。
 
-访问统计参考用户截图 https://geekswg.js.cool/：读取其脚本和服务公开接入文档 https://busuanzi.cc/，确认六个指标的 DOM 标识为 `busuanzi_page_pv`、`busuanzi_page_uv`、`busuanzi_today_pv`、`busuanzi_today_uv`、`busuanzi_site_pv`、`busuanzi_site_uv`。
+页脚访问统计样式参考 https://huxinme.top/ 的 FixIt 原生页脚结构（`.footer-bottom` 下左侧版权、右侧总访客数 / 总访问量 + `由 Hugo 与 FixIt 驱动`），DOM 标识为 `visitor_site_uv`、`visitor_site_pv`。
 
-统计服务脚本为 https://cdn.busuanzi.cc/busuanzi/3.6.9/busuanzi.min.js。服务文档不接受 localhost 或 IP 地址，因此本地不请求服务，集成测试使用模拟响应。
+统计后端采用自有 Cloudflare Worker + D1 同源路由 `https://blog.panghuli.cn/api/visitor-stats`（替代不稳定的公共第三方脚本）。本地预览不请求线上接口，集成测试使用模拟 JSON 响应。
