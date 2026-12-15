@@ -7,6 +7,7 @@
 - `npm ci` 安装依赖；通过 `npm run dev`、`npm run build` 使用项目内的 Dart Sass，不需要全局安装。
 - FixIt v1 参数采用 snake_case，遵循主题官方配置，不添加旧主题的专用模板。
 - 自定义短代码位于 `layouts/shortcodes/`。
-- `make check` 检查脚本和配置；`npm test` 构建站点并运行浏览器检查。交付前都要通过。
+- 写完或修订文章后，交付审阅前必须对照 `docs/writing.md` 自查内容、措辞、排版与配图（含桌面 700px 与手机 375px 实际渲染检查），并在远程/worktree 环境下提供已验证返回 200 的临时公网预览链接。
+- `make check` 检查脚本、文章排版、配图、中文标点、SEO 和配置；`npm test` 构建站点并运行浏览器检查。交付前都要通过。
 - 主站为 `blog.panghuli.cn`；可选子域名构建通过 `--baseURL` 覆盖地址，保持生产构建环境。
 - 推送到 `main` 会触发生产发布；本地验证不执行发布。
