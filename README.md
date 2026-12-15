@@ -114,6 +114,7 @@ hugo new content posts/<slug>/index.md
 
 | 文档 | 内容 |
 | --- | --- |
+| [docs/writing.md](docs/writing.md) | 文章写作、编辑自查（E1–E18）与交付预览规范 |
 | [docs/figures.md](docs/figures.md) | 文章配图的样式、放置和检查规则 |
 | [docs/ci.md](docs/ci.md) | CI 运行规则 |
 | [DESIGN.md](DESIGN.md) | 站点视觉设计 |

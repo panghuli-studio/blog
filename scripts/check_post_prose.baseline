@@ -1,0 +1,427 @@
+content/posts/access-computer-in-home/index.md	paragraphs	15/15 段不足 100 汉字，超过一半
+content/posts/alist/index.md	paragraphs	4/4 段不足 100 汉字，超过一半
+content/posts/antlr/index.md	density	正文段落共 3511 汉字，超过 2800 上限
+content/posts/antlr/index.md	paragraphs	38/51 段不足 100 汉字，超过一半
+content/posts/bash/index.md	paragraphs	4/4 段不足 100 汉字，超过一半
+content/posts/blockchain-data-analyze/index.md	paragraphs	5/6 段不足 100 汉字，超过一半
+content/posts/blockchain-data-analyze/index.md	paragraphs	连续 4 段不足 100 汉字（93, 4, 74, 45），起于「区块链生态建设中，数据服务是非常重要的一环。对项…」
+content/posts/blog-tech-stack/index.md	paragraphs	11/12 段不足 100 汉字，超过一半
+content/posts/chain-analysis-tools/index.md	paragraphs	7/13 段不足 100 汉字，超过一半
+content/posts/chezmoi/index.md	paragraphs	9/9 段不足 100 汉字，超过一半
+content/posts/clash/index.md	paragraphs	30/30 段不足 100 汉字，超过一半
+content/posts/claude/plan.md	paragraphs	5/5 段不足 100 汉字，超过一半
+content/posts/cloudreve/index.md	paragraphs	12/12 段不足 100 汉字，超过一半
+content/posts/cloudreve/index.md	paragraphs	连续 3 段不足 100 汉字（35, 24, 6），起于「[ONLYOFFICE Docs](https:…」
+content/posts/conventional-commit/index.md	paragraphs	19/19 段不足 100 汉字，超过一半
+content/posts/conventional-commit/index.md	paragraphs	连续 3 段不足 100 汉字（25, 18, 80），起于「除了 `fix:` 和 `feat:` 之外，还…」
+content/posts/cryptography-commitments/index.md	density	小节「哈希承诺{#hash_commitment}」有 544 汉字且缺少表格/列表/代码块/引用
+content/posts/cryptography-commitments/index.md	paragraphs	57/59 段不足 100 汉字，超过一半
+content/posts/cryptography-commitments/index.md	paragraphs	连续 3 段不足 100 汉字（18, 70, 66），起于「难度提高一点：如何保证异地猜拳的公平呢？…」
+content/posts/cryptography-commitments/index.md	paragraphs	连续 3 段不足 100 汉字（30, 3, 13），起于「验证方 V 随机选择一个数 z, 发给承诺方，承…」
+content/posts/cryptography-commitments/index.md	paragraphs	连续 3 段不足 100 汉字（39, 59, 47），起于「现在双方可以比较彼此的出拳选择 $m_1$ 和 …」
+content/posts/cryptography-commitments/index.md	paragraphs	连续 3 段不足 100 汉字（42, 79, 74），起于「哈希承诺，用户可以通过以下公式计算关于敏感数据 …」
+content/posts/cryptography-commitments/index.md	paragraphs	连续 3 段不足 100 汉字（45, 99, 71），起于「哈希承诺的构造简单、使用方便，满足密码学承诺基本…」
+content/posts/cryptography-commitments/index.md	paragraphs	连续 4 段不足 100 汉字（40, 25, 15, 44），起于「承诺方公布多项式，验证方根据多项式计算 r 处值…」
+content/posts/cryptography-commitments/index.md	paragraphs	连续 5 段不足 100 汉字（31, 25, 9, 61, 30），起于「对于一段二进制数据，如果我们按照 `32 byt…」
+content/posts/cryptography-commitments/index.md	paragraphs	连续 5 段不足 100 汉字（78, 96, 84, 33, 19），起于「上面的 Merkle 树如果说有其不足之处的话，…」
+content/posts/cryptography/index.md	density	小节「二次约束{#quadratic_constraints}」有 455 汉字且缺少表格/列表/代码块/引用
+content/posts/cryptography/index.md	density	小节「离散对数{#discrete_logarithm}」有 364 汉字且缺少表格/列表/代码块/引用
+content/posts/cryptography/index.md	paragraphs	33/39 段不足 100 汉字，超过一半
+content/posts/cryptography/index.md	paragraphs	连续 3 段不足 100 汉字（9, 9, 28），起于「$e(a + b, c) = e(a, c) +…」
+content/posts/cryptography/index.md	paragraphs	连续 3 段不足 100 汉字（9, 9, 28），起于「$f(x_1 + x_2, y) = f(x_1…」
+content/posts/cryptography/index.md	paragraphs	连续 4 段不足 100 汉字（72, 86, 64, 83），起于「例子： 一个简单的例子是二次规划（Quadrat…」
+content/posts/cryptography/index.md	paragraphs	连续 5 段不足 100 汉字（64, 54, 81, 91, 74），起于「离散对数（Discrete Logarithm）…」
+content/posts/docker/index.md	paragraphs	3/3 段不足 100 汉字，超过一半
+content/posts/elliptic_curve/index.md	density	小节「嵌入度{#embedding_degree}」有 488 汉字且缺少表格/列表/代码块/引用
+content/posts/elliptic_curve/index.md	paragraphs	21/23 段不足 100 汉字，超过一半
+content/posts/elliptic_curve/index.md	paragraphs	连续 3 段不足 100 汉字（40, 37, 23），起于「椭圆曲线配对（Elliptic Curve Pa…」
+content/posts/elliptic_curve/index.md	paragraphs	连续 4 段不足 100 汉字（84, 70, 65, 88），起于「椭圆曲线的嵌入度（Embedding Degre…」
+content/posts/elliptic_curve/index.md	paragraphs	连续 5 段不足 100 汉字（90, 17, 61, 72, 61），起于「Tate 配对（Tate Pairing）是椭圆…」
+content/posts/ethereum/account/index.md	paragraphs	14/14 段不足 100 汉字，超过一半
+content/posts/ethereum/block/index.md	paragraphs	5/5 段不足 100 汉字，超过一半
+content/posts/ethereum/block/index.md	paragraphs	连续 3 段不足 100 汉字（24, 40, 24），起于「以太坊的区块是由区块头、交易列表和叔区块三部分组…」
+content/posts/ethereum/blockscout/index.md	paragraphs	9/9 段不足 100 汉字，超过一半
+content/posts/ethereum/bridge/index.md	paragraphs	19/19 段不足 100 汉字，超过一半
+content/posts/ethereum/bridge/index.md	paragraphs	连续 3 段不足 100 汉字（36, 60, 15），起于「简单地说，bridge 通过允许区块链网络在它们…」
+content/posts/ethereum/consensus/index.md	paragraphs	7/7 段不足 100 汉字，超过一半
+content/posts/ethereum/consensus/index.md	paragraphs	连续 3 段不足 100 汉字（80, 30, 6），起于「Clique 共识是一个 PoA 系统，新区块只…」
+content/posts/ethereum/contract/index.md	paragraphs	6/7 段不足 100 汉字，超过一半
+content/posts/ethereum/danksharding/index.md	density	单段 249 汉字，超过 220：「要求提出者与构建者分离是为了防止个别验证者不得不…」
+content/posts/ethereum/danksharding/index.md	density	单段 306 汉字，超过 220：「[KZG Ceremony](https://c…」
+content/posts/ethereum/danksharding/index.md	density	小节「Danksharding」有 808 汉字且缺少表格/列表/代码块/引用
+content/posts/ethereum/danksharding/index.md	density	小节「Proto-Danksharding」有 1660 汉字且缺少表格/列表/代码块/引用
+content/posts/ethereum/dapp-tools/index.md	paragraphs	3/3 段不足 100 汉字，超过一半
+content/posts/ethereum/data-availability/index.md	density	小节「为什么数据可用性很重要？」有 647 汉字且缺少表格/列表/代码块/引用
+content/posts/ethereum/data-availability/index.md	density	小节「以太坊和数据可用性的未来」有 371 汉字且缺少表格/列表/代码块/引用
+content/posts/ethereum/data-availability/index.md	density	小节「区块链中数据可用性系统的类型」有 607 汉字且缺少表格/列表/代码块/引用
+content/posts/ethereum/data-availability/index.md	density	小节「对于数据可用性问题，有哪些解决方案？」有 1046 汉字且缺少表格/列表/代码块/引用
+content/posts/ethereum/data-availability/index.md	density	正文段落共 3992 汉字，超过 2800 上限
+content/posts/ethereum/data-availability/index.md	paragraphs	47/55 段不足 100 汉字，超过一半
+content/posts/ethereum/data-availability/index.md	paragraphs	连续 3 段不足 100 汉字（65, 49, 60），起于「虽然 rollup 可以通过链下计算来扩展吞吐量…」
+content/posts/ethereum/data-availability/index.md	paragraphs	连续 3 段不足 100 汉字（67, 54, 90），起于「换个角度看数据可用性问题：“我们如何验证一个新产…」
+content/posts/ethereum/data-availability/index.md	paragraphs	连续 3 段不足 100 汉字（71, 70, 96），起于「数据可用性对区块链安全至关重要，否则，“数据扣留…」
+content/posts/ethereum/data-availability/index.md	paragraphs	连续 3 段不足 100 汉字（75, 89, 15），起于「纯粹的 validium 将交易数据存储在区块生…」
+content/posts/ethereum/data-availability/index.md	paragraphs	连续 3 段不足 100 汉字（82, 96, 17），起于「以太坊核心协议主要关注的是数据的可用性，而不是数…」
+content/posts/ethereum/data-availability/index.md	paragraphs	连续 4 段不足 100 汉字（45, 72, 58, 54），起于「然而，为了让以太坊保证 rollup 的安全性，…」
+content/posts/ethereum/data-availability/index.md	paragraphs	连续 4 段不足 100 汉字（59, 71, 78, 14），起于「数据可用性抽样是一种保证数据可用性的密码学机制。…」
+content/posts/ethereum/data-availability/index.md	paragraphs	连续 4 段不足 100 汉字（78, 85, 55, 19），起于「虽然数据可用性委员会在有效期内比现状要好，但信任…」
+content/posts/ethereum/data-availability/index.md	paragraphs	连续 4 段不足 100 汉字（87, 59, 67, 65），起于「虽然数据可用性的经典概念是关于交易数据对验证节点…」
+content/posts/ethereum/eip-1559/index.md	paragraphs	3/3 段不足 100 汉字，超过一半
+content/posts/ethereum/eip-196/index.md	paragraphs	19/21 段不足 100 汉字，超过一半
+content/posts/ethereum/eip-196/index.md	paragraphs	连续 3 段不足 100 汉字（25, 7, 5），起于「如果 `block.number >= BYZA…」
+content/posts/ethereum/eip-196/index.md	paragraphs	连续 3 段不足 100 汉字（74, 66, 61），起于「我们选择了特定的曲线 alt_bn128 ，因为…」
+content/posts/ethereum/eip-196/index.md	paragraphs	连续 4 段不足 100 汉字（41, 15, 72, 22），起于「域元素和标量被编码为 32 字节的大端数字。曲线…」
+content/posts/ethereum/eip-197/index.md	paragraphs	35/38 段不足 100 汉字，超过一半
+content/posts/ethereum/eip-197/index.md	paragraphs	连续 4 段不足 100 汉字（75, 74, 61, 31），起于「我们选择了特定的曲线 `alt_bn128` ，…」
+content/posts/ethereum/eip-197/index.md	paragraphs	连续 5 段不足 100 汉字（23, 13, 21, 17, 24），起于「$F_p$ 的元素被编码为 32 字节的大端数。…」
+content/posts/ethereum/eip-197/index.md	paragraphs	连续 7 段不足 100 汉字（11, 6, 5, 4, 12, 4, 83），起于「群组 $G_1$ 和 $G_2$ 是素数阶`q`…」
+content/posts/ethereum/eip-197/index.md	paragraphs	连续 8 段不足 100 汉字（83, 5, 26, 4, 4, 16, 35, 10），起于「预编译合约可以通过 [椭圆曲线配对函数]({{<…」
+content/posts/ethereum/eip-20/index.md	paragraphs	6/6 段不足 100 汉字，超过一半
+content/posts/ethereum/eip-2718/index.md	paragraphs	9/10 段不足 100 汉字，超过一半
+content/posts/ethereum/eip-2718/index.md	paragraphs	连续 3 段不足 100 汉字（83, 65, 22），起于「由于这些交易类型都采用相同的格式，不同的以太坊客…」
+content/posts/ethereum/eip-4844/index.md	density	小节「动机 (Motivation)」有 353 汉字且缺少表格/列表/代码块/引用
+content/posts/ethereum/eip-4844/index.md	density	正文段落共 2943 汉字，超过 2800 上限
+content/posts/ethereum/eip-4844/index.md	paragraphs	48/56 段不足 100 汉字，超过一半
+content/posts/ethereum/eip-4844/index.md	paragraphs	连续 3 段不足 100 汉字（42, 83, 22），起于「Blob 交易在 mempool 层有很大的数据…」
+content/posts/ethereum/eip-4844/index.md	paragraphs	连续 3 段不足 100 汉字（79, 84, 24），起于「data Gas price 更新规则是为了接近…」
+content/posts/ethereum/eip-4844/index.md	paragraphs	连续 4 段不足 100 汉字（24, 16, 32, 52），起于「Execution-payloads/block…」
+content/posts/ethereum/eip-4844/index.md	paragraphs	连续 4 段不足 100 汉字（48, 61, 27, 16），起于「现在， Blobs 在共识层中被引用，但没有完全…」
+content/posts/ethereum/evm/index.md	paragraphs	6/9 段不足 100 汉字，超过一半
+content/posts/ethereum/foundry/index.md	paragraphs	33/34 段不足 100 汉字，超过一半
+content/posts/ethereum/foundry/index.md	paragraphs	连续 3 段不足 100 汉字（14, 5, 22），起于「以下是 Forge 用于差异测试的一些示例。…」
+content/posts/ethereum/foundry/index.md	paragraphs	连续 3 段不足 100 汉字（36, 69, 7），起于「forge 默认使用 [git 子模块](htt…」
+content/posts/ethereum/foundry/index.md	paragraphs	连续 6 段不足 100 汉字（71, 76, 17, 89, 37, 69），起于「不变式测试允许对一组不变式表达式进行测试，测试的…」
+content/posts/ethereum/geth/basic-tracing/index.md	paragraphs	12/14 段不足 100 汉字，超过一半
+content/posts/ethereum/geth/buildin-tracers/index.md	paragraphs	18/19 段不足 100 汉字，超过一半
+content/posts/ethereum/geth/pieces/index.md	paragraphs	14/14 段不足 100 汉字，超过一半
+content/posts/ethereum/geth/tracing/index.md	density	单段 246 汉字，超过 220：「跟踪（tracing）允许用户精确检查 EVM …」
+content/posts/ethereum/geth/tracing/index.md	density	小节「跟踪类型」有 524 汉字且缺少表格/列表/代码块/引用
+content/posts/ethereum/geth/tracing/index.md	paragraphs	13/18 段不足 100 汉字，超过一半
+content/posts/ethereum/geth/tracing/index.md	paragraphs	连续 3 段不足 100 汉字（69, 58, 31），起于「`debug_getAccessibleStat…」
+content/posts/ethereum/hardhat/index.md	paragraphs	28/28 段不足 100 汉字，超过一半
+content/posts/ethereum/hardhat/index.md	paragraphs	连续 3 段不足 100 汉字（26, 30, 12），起于「[以太坊如何合约验证]({{< ref "pos…」
+content/posts/ethereum/hardhat/index.md	paragraphs	连续 3 段不足 100 汉字（35, 89, 4），起于「通过 `npx hardhat node`， 可…」
+content/posts/ethereum/hardhat/index.md	paragraphs	连续 3 段不足 100 汉字（48, 14, 14），起于「[hardhat](https://hardha…」
+content/posts/ethereum/hardhat/index.md	paragraphs	连续 4 段不足 100 汉字（19, 37, 25, 23），起于「Hardhat 内置一个交互式 JavaScri…」
+content/posts/ethereum/hive/client/index.md	paragraphs	13/14 段不足 100 汉字，超过一半
+content/posts/ethereum/hive/client/index.md	paragraphs	连续 5 段不足 100 汉字（52, 33, 59, 53, 11），起于「客户端是可以通过 simulation 实例化的…」
+content/posts/ethereum/hive/code/index.md	paragraphs	20/20 段不足 100 汉字，超过一半
+content/posts/ethereum/hive/overview/index.md	paragraphs	28/30 段不足 100 汉字，超过一半
+content/posts/ethereum/hive/overview/index.md	paragraphs	连续 3 段不足 100 汉字（17, 16, 44），起于「`hivechain` 工具可以创建 RLP 编…」
+content/posts/ethereum/hive/overview/index.md	paragraphs	连续 3 段不足 100 汉字（39, 67, 31），起于「当客户端完成启动时，simulator 程序在 …」
+content/posts/ethereum/hive/overview/index.md	paragraphs	连续 3 段不足 100 汉字（50, 5, 22），起于「Hive simulation 运行的结果存储在…」
+content/posts/ethereum/hive/overview/index.md	paragraphs	连续 4 段不足 100 汉字（13, 32, 35, 70），起于「本节说明单个 simulation 运行的工作原…」
+content/posts/ethereum/hive/overview/index.md	paragraphs	连续 6 段不足 100 汉字（25, 26, 10, 18, 46, 9），起于「运行 simulation 需要 [Docker…」
+content/posts/ethereum/hive/practice/index.md	paragraphs	8/8 段不足 100 汉字，超过一半
+content/posts/ethereum/hive/simulator/index.md	density	小节「引言 [^1]」有 432 汉字且缺少表格/列表/代码块/引用
+content/posts/ethereum/hive/simulator/index.md	paragraphs	24/25 段不足 100 汉字，超过一半
+content/posts/ethereum/hive/simulator/index.md	paragraphs	连续 3 段不足 100 汉字（37, 42, 12），起于「一个测试套件可以包含多个测试用例（test ca…」
+content/posts/ethereum/hive/simulator/index.md	paragraphs	连续 6 段不足 100 汉字（9, 33, 53, 25, 88, 96），起于「本文解释了如何编写 hive simulator…」
+content/posts/ethereum/network/index.md	paragraphs	3/3 段不足 100 汉字，超过一半
+content/posts/ethereum/on-settlement-finality/index.md	density	单段 228 汉字，超过 220：「该论点的第二个版本要简单得多，也务实得多。假设在…」
+content/posts/ethereum/on-settlement-finality/index.md	density	单段 228 汉字，超过 220：「还有其他的效率问题。因为公共区块链必须保持高度的…」
+content/posts/ethereum/on-settlement-finality/index.md	density	单段 245 汉字，超过 220：「最后一个技术问题是延时。公共链在公共互联网上数以…」
+content/posts/ethereum/on-settlement-finality/index.md	density	单段 262 汉字，超过 220：「这里的概率逻辑很简单：如果攻击者拥有网络中不到 …」
+content/posts/ethereum/on-settlement-finality/index.md	density	单段 273 汉字，超过 220：「然而，这种概率逻辑假设 75% 的节点行为是诚实…」
+content/posts/ethereum/on-settlement-finality/index.md	density	单段 303 汉字，超过 220：「同时，公共区块链本身当然有很多优势，可能有很多用…」
+content/posts/ethereum/on-settlement-finality/index.md	density	单段 331 汉字，超过 220：「人们提出的另一个担忧是，公共区块链是抗审查的，允…」
+content/posts/ethereum/on-settlement-finality/index.md	density	小节「Casper 的最终性」有 517 汉字且缺少表格/列表/代码块/引用
+content/posts/ethereum/on-settlement-finality/index.md	density	小节「工作量证明的最终性」有 669 汉字且缺少表格/列表/代码块/引用
+content/posts/ethereum/on-settlement-finality/index.md	density	小节「抗审查制度，以及其他实际关注的问题」有 1107 汉字且缺少表格/列表/代码块/引用
+content/posts/ethereum/on-settlement-finality/index.md	density	正文段落共 4774 汉字，超过 2800 上限
+content/posts/ethereum/openzeppelin/index.md	paragraphs	3/3 段不足 100 汉字，超过一半
+content/posts/ethereum/optimism/bedrock/deposits/index.md	paragraphs	39/40 段不足 100 汉字，超过一半
+content/posts/ethereum/optimism/bedrock/deposits/index.md	paragraphs	连续 3 段不足 100 汉字（14, 30, 8），起于「Deposit Contract 被部署到 L1…」
+content/posts/ethereum/optimism/bedrock/deposits/index.md	paragraphs	连续 3 段不足 100 汉字（23, 36, 42），起于「如果 deposit 中没有`sourceHas…」
+content/posts/ethereum/optimism/bedrock/deposits/index.md	paragraphs	连续 3 段不足 100 汉字（27, 83, 35），起于「与 [EIP-155](https://eips…」
+content/posts/ethereum/optimism/bedrock/deposits/index.md	paragraphs	连续 3 段不足 100 汉字（74, 34, 97），起于「L2 不能购买 gas，也不提供退款。用于 de…」
+content/posts/ethereum/optimism/bedrock/deposits/index.md	paragraphs	连续 4 段不足 100 汉字（4, 12, 30, 28），起于「为了执行 deposited transacti…」
+content/posts/ethereum/optimism/bedrock/derivation/index.md	density	小节「Batch Submission」有 696 汉字且缺少表格/列表/代码块/引用
+content/posts/ethereum/optimism/bedrock/derivation/index.md	paragraphs	39/42 段不足 100 汉字，超过一半
+content/posts/ethereum/optimism/bedrock/derivation/index.md	paragraphs	连续 3 段不足 100 汉字（27, 52, 75），起于「以上描述了 L2 链推导的一般过程，并具体说明了…」
+content/posts/ethereum/optimism/bedrock/derivation/index.md	paragraphs	连续 3 段不足 100 汉字（59, 35, 15），起于「[L2 链推导 (chain derivatio…」
+content/posts/ethereum/optimism/bedrock/derivation/index.md	paragraphs	连续 3 段不足 100 汉字（80, 63, 5），起于「在 L1 检索 stage ，我们从 outer…」
+content/posts/ethereum/optimism/bedrock/derivation/index.md	paragraphs	连续 4 段不足 100 汉字（37, 33, 53, 43），起于「批量提交与 L2 链的推导密切相关，因为推导过程…」
+content/posts/ethereum/optimism/bedrock/derivation/index.md	paragraphs	连续 4 段不足 100 汉字（40, 49, 13, 3），起于「(1) 这有助于缓解由于交易随机数导致同一签名者…」
+content/posts/ethereum/optimism/bedrock/derivation/index.md	paragraphs	连续 5 段不足 100 汉字（28, 75, 38, 72, 10），起于「数据流从 pipeline 的起点（外部）流向终…」
+content/posts/ethereum/optimism/bedrock/derivation/index.md	paragraphs	连续 6 段不足 100 汉字（75, 49, 38, 97, 49, 11），起于「定序器接受来自用户的 L2 交易。它通过这些交易…」
+content/posts/ethereum/optimism/bedrock/ee/index.md	paragraphs	26/26 段不足 100 汉字，超过一半
+content/posts/ethereum/optimism/bedrock/ee/index.md	paragraphs	连续 3 段不足 100 汉字（13, 21, 32），起于「引擎接口使用 [EIP-2718](https:…」
+content/posts/ethereum/optimism/bedrock/ee/index.md	paragraphs	连续 3 段不足 100 汉字（39, 35, 6），起于「此处使用的类型表示法与 [以太坊 JSON-RP…」
+content/posts/ethereum/optimism/bedrock/guaranteed-gas-market/index.md	paragraphs	11/11 段不足 100 汉字，超过一半
+content/posts/ethereum/optimism/bedrock/guaranteed-gas-market/index.md	paragraphs	连续 3 段不足 100 汉字（42, 54, 73），起于「必须限制单个 L1 区块中可以购买的 guara…」
+content/posts/ethereum/optimism/bedrock/guaranteed-gas-market/index.md	paragraphs	连续 4 段不足 100 汉字（60, 67, 15, 90），起于「[deposited transaction](…」
+content/posts/ethereum/optimism/bedrock/introduction/index.md	paragraphs	14/14 段不足 100 汉字，超过一半
+content/posts/ethereum/optimism/bedrock/overview/index.md	paragraphs	24/25 段不足 100 汉字，超过一半
+content/posts/ethereum/optimism/bedrock/overview/index.md	paragraphs	连续 3 段不足 100 汉字（4, 44, 62），起于「规范链接：[Execution Engine](…」
+content/posts/ethereum/optimism/bedrock/overview/index.md	paragraphs	连续 3 段不足 100 汉字（4, 47, 62），起于「规范链接：[deposits]({{< ref …」
+content/posts/ethereum/optimism/bedrock/overview/index.md	paragraphs	连续 5 段不足 100 汉字（20, 49, 93, 58, 71），起于「rollup chain 被细分为 epoch。…」
+content/posts/ethereum/optimism/bedrock/rollup-node/index.md	paragraphs	8/8 段不足 100 汉字，超过一半
+content/posts/ethereum/optimism/code/op-node/driver/index.md	paragraphs	5/5 段不足 100 汉字，超过一半
+content/posts/ethereum/optimism/code/op-node/rollup-node/index.md	paragraphs	4/4 段不足 100 汉字，超过一半
+content/posts/ethereum/optimism/code/op-node/rollup-node/index.md	paragraphs	连续 4 段不足 100 汉字（50, 30, 11, 20），起于「rollup node 有点类似于 consen…」
+content/posts/ethereum/optimism/code/overview/index.md	paragraphs	3/3 段不足 100 汉字，超过一半
+content/posts/ethereum/oracle/index.md	density	小节「为什么需要 Oracle」有 562 汉字且缺少表格/列表/代码块/引用
+content/posts/ethereum/oracle/index.md	density	正文段落共 4115 汉字，超过 2800 上限
+content/posts/ethereum/oracle/index.md	paragraphs	61/65 段不足 100 汉字，超过一半
+content/posts/ethereum/oracle/index.md	paragraphs	连续 3 段不足 100 汉字（48, 90, 40），起于「Oracle Contract 是 Oracle…」
+content/posts/ethereum/oracle/index.md	paragraphs	连续 3 段不足 100 汉字（58, 37, 49），起于「去中心化的 oracle 服务确保了智能合约的链…」
+content/posts/ethereum/oracle/index.md	paragraphs	连续 3 段不足 100 汉字（64, 86, 74），起于「某些区块链应用，如基于区块链的游戏或彩票计划，需…」
+content/posts/ethereum/oracle/index.md	paragraphs	连续 3 段不足 100 汉字（65, 92, 47），起于「`Oracle Node`是 Oracle 服务…」
+content/posts/ethereum/oracle/index.md	paragraphs	连续 3 段不足 100 汉字（74, 89, 71），起于「一些去中心化的 Oracle 网络要求参与者使用…」
+content/posts/ethereum/oracle/index.md	paragraphs	连续 4 段不足 100 汉字（83, 91, 94, 94），起于「对于像以太坊这样的公共区块链来说，全世界有成千上…」
+content/posts/ethereum/oracle/index.md	paragraphs	连续 4 段不足 100 汉字（94, 37, 63, 30），起于「去中心化的金融（DeFi）应用允许点对点的贷款、…」
+content/posts/ethereum/oracle/index.md	paragraphs	连续 5 段不足 100 汉字（29, 81, 51, 78, 65），起于「在大多数情况下，合约的大部分功能是公开的，可以被…」
+content/posts/ethereum/overview/index.md	paragraphs	3/3 段不足 100 汉字，超过一半
+content/posts/ethereum/proto-danksharding/index.md	density	单段 306 汉字，超过 220：「[kzg ceremony](https://c…」
+content/posts/ethereum/proto-danksharding/index.md	density	正文段落共 3161 汉字，超过 2800 上限
+content/posts/ethereum/proto-danksharding/index.md	paragraphs	42/49 段不足 100 汉字，超过一半
+content/posts/ethereum/proto-danksharding/index.md	paragraphs	连续 3 段不足 100 汉字（40, 26, 50），起于「在架构层面，EIP-4844 引入了新的交易类型…」
+content/posts/ethereum/proto-danksharding/index.md	paragraphs	连续 3 段不足 100 汉字（42, 12, 56），起于「其中，前两笔开销都是 Rollup 网络上的花费…」
+content/posts/ethereum/proto-danksharding/index.md	paragraphs	连续 3 段不足 100 汉字（46, 64, 13），起于「当前以太坊 L2 大多以 [Rollups](h…」
+content/posts/ethereum/proto-danksharding/index.md	paragraphs	连续 4 段不足 100 汉字（36, 66, 43, 57），起于「首先，L2 Sequencer 确定交易，将交易…」
+content/posts/ethereum/proto-danksharding/index.md	paragraphs	连续 4 段不足 100 汉字（88, 6, 91, 17），起于「其实我们可以观察到，L2 的交易压缩数据的上传，…」
+content/posts/ethereum/proto-danksharding/index.md	paragraphs	连续 5 段不足 100 汉字（25, 57, 22, 58, 38），起于「Proto-Danksharding，也被称为 …」
+content/posts/ethereum/protocol/eth/index.md	density	小节「常见消息」有 897 汉字且缺少表格/列表/代码块/引用
+content/posts/ethereum/protocol/eth/index.md	paragraphs	24/27 段不足 100 汉字，超过一半
+content/posts/ethereum/protocol/eth/index.md	paragraphs	连续 3 段不足 100 汉字（32, 92, 36），起于「与其他 peer 建立连接后，必须发送`Stat…」
+content/posts/ethereum/protocol/eth/index.md	paragraphs	连续 3 段不足 100 汉字（78, 45, 47），起于「所有节点必须交换待处理的交易，以便将它们转发给矿…」
+content/posts/ethereum/roadmap/danksharding/index.md	density	单段 249 汉字，超过 220：「要求提出者与构建者分离是为了防止个别验证者不得不…」
+content/posts/ethereum/roadmap/danksharding/index.md	density	单段 306 汉字，超过 220：「KZG Ceremony 是一种让整个以太坊社区…」
+content/posts/ethereum/roadmap/danksharding/index.md	density	小节「什么是 Danksharding？」有 726 汉字且缺少表格/列表/代码块/引用
+content/posts/ethereum/roadmap/danksharding/index.md	density	小节「什么是 Proto-Danksharding？」有 1649 汉字且缺少表格/列表/代码块/引用
+content/posts/ethereum/rollup/ground-up-guide-zkevm-evm-compatibility-rollups/index.md	density	单段 228 汉字，超过 220：「另一个采用这种策略的团队是 [zkSync](h…」
+content/posts/ethereum/rollup/ground-up-guide-zkevm-evm-compatibility-rollups/index.md	density	单段 230 汉字，超过 220：「其次，通过转译器支持 Solidity 有可能导…」
+content/posts/ethereum/rollup/ground-up-guide-zkevm-evm-compatibility-rollups/index.md	density	单段 232 汉字，超过 220：「然而，这并不像我们创建一个全新的 L1 区块链时…」
+content/posts/ethereum/rollup/ground-up-guide-zkevm-evm-compatibility-rollups/index.md	density	单段 263 汉字，超过 220：「从技术上讲，你的链可以有一个 EVM 运行时，而…」
+content/posts/ethereum/rollup/ground-up-guide-zkevm-evm-compatibility-rollups/index.md	density	单段 284 汉字，超过 220：「重要的是要明白，以上这些方法没有哪一个是本质上优…」
+content/posts/ethereum/rollup/ground-up-guide-zkevm-evm-compatibility-rollups/index.md	density	单段 307 汉字，超过 220：「不幸的是，EVM 的核心基础设施并不适合 zk-…」
+content/posts/ethereum/rollup/ground-up-guide-zkevm-evm-compatibility-rollups/index.md	density	正文段落共 6241 汉字，超过 2800 上限
+content/posts/ethereum/rollup/ground-up-guide-zkevm-evm-compatibility-rollups/index.md	paragraphs	34/60 段不足 100 汉字，超过一半
+content/posts/ethereum/slither/index.md	paragraphs	8/8 段不足 100 汉字，超过一半
+content/posts/ethereum/snap/index.md	paragraphs	10/16 段不足 100 汉字，超过一半
+content/posts/ethereum/solidity-lint/index.md	paragraphs	19/19 段不足 100 汉字，超过一半
+content/posts/ethereum/solidity-lint/index.md	paragraphs	连续 3 段不足 100 汉字（71, 38, 14），起于「[mythril](https://github…」
+content/posts/ethereum/solidity-lint/index.md	paragraphs	连续 5 段不足 100 汉字（12, 8, 25, 15, 7），起于「可以通过 `npx solhint list-r…」
+content/posts/ethereum/solidity/index.md	paragraphs	16/16 段不足 100 汉字，超过一半
+content/posts/ethereum/solidity/index.md	paragraphs	连续 3 段不足 100 汉字（4, 13, 32），起于「推荐安装。…」
+content/posts/ethereum/syncmode/index.md	density	单段 272 汉字，超过 220：「有几种方法可以同步 Geth 节点。默认是使用快…」
+content/posts/ethereum/syncmode/index.md	density	单段 281 汉字，超过 220：「快照同步的节点在内存中保存最近的 128 个块状…」
+content/posts/ethereum/syncmode/index.md	density	单段 283 汉字，超过 220：「轻节点同步速度非常快，并存储了最少的区块链数据。…」
+content/posts/ethereum/syncmode/index.md	paragraphs	15/25 段不足 100 汉字，超过一半
+content/posts/ethereum/uniswap/v2/core-concepts/flash-swaps/index.md	paragraphs	10/13 段不足 100 汉字，超过一半
+content/posts/ethereum/uniswap/v2/core-concepts/flash-swaps/index.md	paragraphs	连续 4 段不足 100 汉字（22, 42, 83, 50），起于「闪电互换可以用来提高使用借贷协议和 Uniswa…」
+content/posts/ethereum/uniswap/v2/core-concepts/oracles/index.md	paragraphs	30/36 段不足 100 汉字，超过一半
+content/posts/ethereum/uniswap/v2/core-concepts/oracles/index.md	paragraphs	连续 3 段不足 100 汉字（48, 80, 81），起于「`价格预言机 (Price Oracle)` 是…」
+content/posts/ethereum/uniswap/v2/core-concepts/oracles/index.md	paragraphs	连续 3 段不足 100 汉字（62, 66, 91），起于「windowSize 表示时间窗口大小，比如 2…」
+content/posts/ethereum/uniswap/v2/core-concepts/oracles/index.md	paragraphs	连续 4 段不足 100 汉字（36, 46, 60, 18），起于「PERIOD 指定为了 24 小时，说明这个示例…」
+content/posts/ethereum/uniswap/v2/core-concepts/oracles/index.md	paragraphs	连续 5 段不足 100 汉字（26, 32, 31, 9, 27），起于「如上图可知，合约第一个区块为 block 122…」
+content/posts/ethereum/uniswap/v2/core-concepts/pool/index.md	density	单段 263 汉字，超过 220：「虽然订单簿是金融业的基础，并且在某些情况下非常有…」
+content/posts/ethereum/uniswap/v2/core-concepts/pool/index.md	density	小节「Why pools?」有 590 汉字且缺少表格/列表/代码块/引用
+content/posts/ethereum/uniswap/v2/core-concepts/pool/index.md	paragraphs	12/15 段不足 100 汉字，超过一半
+content/posts/ethereum/uniswap/v2/core-concepts/pool/index.md	paragraphs	连续 4 段不足 100 汉字（24, 75, 53, 60），起于「Uniswap 专注于以太坊的优势，从第一原则出…」
+content/posts/ethereum/uniswap/v2/core-concepts/pool/index.md	paragraphs	连续 4 段不足 100 汉字（41, 59, 52, 12），起于「每当有交易发生，就会向交易发送者收取 0.3% …」
+content/posts/ethereum/uniswap/v2/core-concepts/swap/index.md	paragraphs	9/10 段不足 100 汉字，超过一半
+content/posts/ethereum/uniswap/v2/core-concepts/swap/index.md	paragraphs	连续 6 段不足 100 汉字（21, 89, 39, 53, 65, 41），起于「Uniswap 中的代币交换用于将一种 ERC-…」
+content/posts/ethereum/uniswap/v2/core/index.md	density	单段 296 汉字，超过 220：「选择 UQ112.112 格式是出于（Solid…」
+content/posts/ethereum/uniswap/v2/core/index.md	density	小节「介绍」有 497 汉字且缺少表格/列表/代码块/引用
+content/posts/ethereum/uniswap/v2/core/index.md	density	正文段落共 6063 汉字，超过 2800 上限
+content/posts/ethereum/uniswap/v2/core/index.md	paragraphs	59/76 段不足 100 汉字，超过一半
+content/posts/ethereum/uniswap/v2/core/index.md	paragraphs	连续 3 段不足 100 汉字（56, 44, 63），起于「使用以太坊原生代币 ETH 进行交易的接口，与使…」
+content/posts/ethereum/uniswap/v2/core/index.md	paragraphs	连续 3 段不足 100 汉字（91, 66, 67），起于「虽然 V2 的合约也是不可升级的，但是它支持通过…」
+content/posts/ethereum/uniswap/v2/core/index.md	paragraphs	连续 3 段不足 100 汉字（93, 94, 78），起于「具体来说，Uniswap V2 通过在每个区块第…」
+content/posts/ethereum/uniswap/v2/core/index.md	paragraphs	连续 4 段不足 100 汉字（35, 15, 11, 67），起于「假设协议手续费对应的流动性代币数量为 $s_m$…」
+content/posts/ethereum/uniswap/v2/core/index.md	paragraphs	连续 5 段不足 100 汉字（34, 87, 27, 84, 44），起于「与 v1 不同，Uniswap v2 规定首次铸…」
+content/posts/ethereum/uniswap/v2/core/index.md	paragraphs	连续 7 段不足 100 汉字（39, 22, 86, 53, 63, 42, 44），起于「本文作为《深入理解 Uniswap》系列的第一篇…」
+content/posts/ethereum/uniswap/v2/deploy/index.md	paragraphs	88/88 段不足 100 汉字，超过一半
+content/posts/ethereum/uniswap/v2/deploy/index.md	paragraphs	连续 3 段不足 100 汉字（40, 53, 81），起于「我们想要在交易所添加自己的代币该怎么办呢？下面我…」
+content/posts/ethereum/uniswap/v2/deploy/index.md	paragraphs	连续 3 段不足 100 汉字（42, 9, 23），起于「由于智能合约代码存放在两个仓库，不便统一部署，先…」
+content/posts/ethereum/uniswap/v2/deploy/index.md	paragraphs	连续 3 段不足 100 汉字（48, 13, 30），起于「tokens.json 文件完成编辑后就可以上传…」
+content/posts/ethereum/uniswap/v2/deploy/index.md	paragraphs	连续 3 段不足 100 汉字（5, 20, 4），起于「参考 [Deploying ENS on a P…」
+content/posts/ethereum/uniswap/v2/deploy/index.md	paragraphs	连续 3 段不足 100 汉字（64, 44, 14），起于「`tokens`  字段是一个数组类型，它负责描…」
+content/posts/ethereum/uniswap/v2/guides/providing-Liquidity/index.md	density	小节「使用 Router」有 455 汉字且缺少表格/列表/代码块/引用
+content/posts/ethereum/uniswap/v2/overview/index.md	density	正文段落共 2806 汉字，超过 2800 上限
+content/posts/ethereum/uniswap/v2/overview/index.md	paragraphs	47/56 段不足 100 汉字，超过一半
+content/posts/ethereum/uniswap/v2/overview/index.md	paragraphs	连续 3 段不足 100 汉字（4, 4, 42），起于「[参考文档](https://docs.unis…」
+content/posts/ethereum/uniswap/v2/overview/index.md	paragraphs	连续 3 段不足 100 汉字（4, 9, 6），起于「[^2]: [Uniswap 深度科普](htt…」
+content/posts/ethereum/uniswap/v2/overview/index.md	paragraphs	连续 3 段不足 100 汉字（48, 29, 79），起于「Uniswap 是以太坊区块链上的一个自动化的流…」
+content/posts/ethereum/upgradeable-contract/index.md	density	正文段落共 4179 汉字，超过 2800 上限
+content/posts/ethereum/upgradeable-contract/index.md	paragraphs	71/84 段不足 100 汉字，超过一半
+content/posts/ethereum/upgradeable-contract/index.md	paragraphs	连续 3 段不足 100 汉字（29, 11, 9），起于「下面，我们将通过使用 [OpenZeppelin…」
+content/posts/ethereum/upgradeable-contract/index.md	paragraphs	连续 3 段不足 100 汉字（68, 17, 75），起于「现在，在 EVM 中，应用程序状态和应用程序逻辑…」
+content/posts/ethereum/upgradeable-contract/index.md	paragraphs	连续 4 段不足 100 汉字（15, 27, 88, 53），起于「让我们深入了解一下它的工作原理。…」
+content/posts/ethereum/upgradeable-contract/index.md	paragraphs	连续 5 段不足 100 汉字（95, 61, 44, 81, 86），起于「逻辑合约仍将在代理合约的上下文中执行，从而利用代…」
+content/posts/ethereum/verify-contract/index.md	density	小节「合约验证工具」有 843 汉字且缺少表格/列表/代码块/引用
+content/posts/ethereum/verify-contract/index.md	density	小节「完全验证 (full verification)」有 513 汉字且缺少表格/列表/代码块/引用
+content/posts/ethereum/verify-contract/index.md	density	小节「源码验证」有 631 汉字且缺少表格/列表/代码块/引用
+content/posts/ethereum/verify-contract/index.md	paragraphs	27/35 段不足 100 汉字，超过一半
+content/posts/ethereum/verify-contract/index.md	paragraphs	连续 5 段不足 100 汉字（30, 69, 65, 60, 13），起于「Etherscan 除了作为区块浏览器，也为智能…」
+content/posts/ethereum/verify-contract/index.md	paragraphs	连续 5 段不足 100 汉字（81, 62, 15, 41, 42），起于「[Tenderly](https://tende…」
+content/posts/ethereum/zkevm/index.md	density	小节「什么是 ZKEVM？」有 382 汉字且缺少表格/列表/代码块/引用
+content/posts/ethereum/zkevm/index.md	density	正文段落共 4207 汉字，超过 2800 上限
+content/posts/ethereum/zkevm/index.md	paragraphs	60/64 段不足 100 汉字，超过一半
+content/posts/ethereum/zkevm/index.md	paragraphs	连续 3 段不足 100 汉字（63, 63, 53），起于「Polygon Hermez 是一个配备了兼容 …」
+content/posts/ethereum/zkevm/index.md	paragraphs	连续 3 段不足 100 汉字（69, 45, 84），起于「[Scroll](https://scroll.…」
+content/posts/ethereum/zkevm/index.md	paragraphs	连续 4 段不足 100 汉字（43, 70, 50, 32），起于「ZKEVM 是一种虚拟机，它生成 [零知识证明]…」
+content/posts/ethereum/zkevm/index.md	paragraphs	连续 4 段不足 100 汉字（52, 80, 65, 69），起于「Rollups 通过将交易数据写入以太坊主网来获…」
+content/posts/ethereum/zkevm/index.md	paragraphs	连续 5 段不足 100 汉字（78, 61, 73, 69, 61），起于「除了更好的安全性，ZK-Rollup 还有一个优…」
+content/posts/ethereum/zkevm/spec/index.md	paragraphs	13/17 段不足 100 汉字，超过一半
+content/posts/ethereum/zkp/index.md	paragraphs	15/16 段不足 100 汉字，超过一半
+content/posts/ethereum/zkp/index.md	paragraphs	连续 4 段不足 100 汉字（26, 3, 26, 2），起于「STARK 和 SNARK 只有一字之差，但有很…」
+content/posts/ethereum/zkrollup/index.md	density	小节「概述」有 414 汉字且缺少表格/列表/代码块/引用
+content/posts/ethereum/zkrollup/index.md	paragraphs	11/15 段不足 100 汉字，超过一半
+content/posts/ethereum/zkrollup/index.md	paragraphs	连续 3 段不足 100 汉字（67, 97, 57），起于「ZK-rollups将每个在链下处理的交易的状态…」
+content/posts/ethereum/zksnark/index.md	paragraphs	21/28 段不足 100 汉字，超过一半
+content/posts/ethereum/zksnark/index.md	paragraphs	连续 5 段不足 100 汉字（18, 22, 28, 37, 31），起于「用于指定有限域上的加法和乘法的算术门。…」
+content/posts/ethereum/zksnark/index.md	paragraphs	连续 9 段不足 100 汉字（25, 54, 47, 34, 37, 7, 45, 50, 45），起于「该声明“ω是原始根 2^k 次方”意味着ω^(2…」
+content/posts/evmos/index.md	paragraphs	3/3 段不足 100 汉字，超过一半
+content/posts/evmos/index.md	paragraphs	连续 3 段不足 100 汉字（23, 9, 52），起于「本文档说明 feemarket 模块，该模块允许…」
+content/posts/exploring-elliptic-curve-pairings/index.md	density	小节「什么是配对」有 657 汉字且缺少表格/列表/代码块/引用
+content/posts/exploring-elliptic-curve-pairings/index.md	density	正文段落共 3886 汉字，超过 2800 上限
+content/posts/exploring-elliptic-curve-pairings/index.md	paragraphs	33/50 段不足 100 汉字，超过一半
+content/posts/exploring-elliptic-curve-pairings/index.md	paragraphs	连续 3 段不足 100 汉字（13, 7, 23），起于「现在，让我们来看看乘积 $F_P \cdot F…」
+content/posts/exploring-elliptic-curve-pairings/index.md	paragraphs	连续 3 段不足 100 汉字（38, 51, 76），起于「我们也可以扩展素数域；例如，我们可以使用 $i$…」
+content/posts/exploring-elliptic-curve-pairings/index.md	paragraphs	连续 3 段不足 100 汉字（71, 85, 64），起于「我们知道，每一个“有理函数”（即，只通过有限数量…」
+content/posts/exploring-elliptic-curve-pairings/index.md	paragraphs	连续 4 段不足 100 汉字（60, 58, 35, 6），起于「那么，我们在上面介绍的这个有趣的 $e(P,Q)…」
+content/posts/feilian-vpn-proxy-isolation/index.md	paragraphs	6/7 段不足 100 汉字，超过一半
+content/posts/geth/ch00-00-introduction/index.md	paragraphs	5/6 段不足 100 汉字，超过一半
+content/posts/geth/ch00-01-getting-started/index.md	paragraphs	20/22 段不足 100 汉字，超过一半
+content/posts/geth/ch00-01-getting-started/index.md	paragraphs	连续 3 段不足 100 汉字（88, 64, 97），起于「以太坊节点由两个客户端组成：一个执行客户端和一个…」
+content/posts/geth/ch00-02-private-network/index.md	paragraphs	8/8 段不足 100 汉字，超过一半
+content/posts/geth/ch01-01-develop-environment/index.md	paragraphs	9/9 段不足 100 汉字，超过一半
+content/posts/geth/ch01-02-geth-node/index.md	paragraphs	19/19 段不足 100 汉字，超过一半
+content/posts/geth/ch01-02-geth-node/index.md	paragraphs	连续 4 段不足 100 汉字（22, 75, 79, 19），起于「在初始化期间，允许执行基本操作，如打开键值数据库…」
+content/posts/geth/ch01-02-geth-node/index.md	paragraphs	连续 4 段不足 100 汉字（47, 76, 55, 39），起于「如果多个节点实例具有不同的实例名称（通过 `Na…」
+content/posts/geth/ch01-02-geth-node/index.md	paragraphs	连续 5 段不足 100 汉字（85, 72, 57, 62, 37），起于「节点实例使用的所有文件系统资源都位于名为 "da…」
+content/posts/geth/ch01-03-rpc/index.md	paragraphs	7/7 段不足 100 汉字，超过一半
+content/posts/geth/ch60-01-transaction/index.md	paragraphs	4/4 段不足 100 汉字，超过一半
+content/posts/geth/ch60-02-blockchain/index.md	density	小节「prune block」有 404 汉字且缺少表格/列表/代码块/引用
+content/posts/geth/ch60-02-blockchain/index.md	paragraphs	22/28 段不足 100 汉字，超过一半
+content/posts/geth/ch60-02-blockchain/index.md	paragraphs	连续 3 段不足 100 汉字（4, 6, 61），起于「[eth.New](https://github…」
+content/posts/geth/ch60-02-blockchain/index.md	paragraphs	连续 3 段不足 100 汉字（59, 61, 33），起于「将块导入区块链是根据两阶段验证器 (valida…」
+content/posts/geth/ch60-07-evm/index.md	paragraphs	13/13 段不足 100 汉字，超过一半
+content/posts/geth/ch60-07-evm/index.md	paragraphs	连续 3 段不足 100 汉字（29, 18, 60），起于「还可以通过 http.go 中的 [Subscr…」
+content/posts/github-actions/index.md	density	小节「概述」有 586 汉字且缺少表格/列表/代码块/引用
+content/posts/github-actions/index.md	paragraphs	16/16 段不足 100 汉字，超过一半
+content/posts/github-actions/index.md	paragraphs	连续 3 段不足 100 汉字（11, 87, 72），起于「`job`是`workflow`中在同一`run…」
+content/posts/github-actions/index.md	paragraphs	连续 3 段不足 100 汉字（26, 71, 9），起于「`workflow`定义在`repo`的`.gi…」
+content/posts/github-actions/index.md	paragraphs	连续 3 段不足 100 汉字（55, 19, 13），起于「`action`是 GitHub Actions…」
+content/posts/github-multi-accounts/index.md	paragraphs	15/15 段不足 100 汉字，超过一半
+content/posts/github/index.md	paragraphs	7/7 段不足 100 汉字，超过一半
+content/posts/go-context/index.md	paragraphs	22/22 段不足 100 汉字，超过一半
+content/posts/go-context/index.md	paragraphs	连续 3 段不足 100 汉字（31, 94, 58），起于「context 在 golang 中的主要作用是…」
+content/posts/go-context/index.md	paragraphs	连续 3 段不足 100 汉字（38, 32, 54），起于「WithCancel 返回一个带有新 Done …」
+content/posts/go-context/index.md	paragraphs	连续 3 段不足 100 汉字（80, 32, 34），起于「WithDeadline 返回一个父 conte…」
+content/posts/go-http/index.md	paragraphs	7/7 段不足 100 汉字，超过一半
+content/posts/go-lint/index.md	paragraphs	8/8 段不足 100 汉字，超过一半
+content/posts/go-lint/index.md	paragraphs	连续 3 段不足 100 汉字（7, 22, 45），起于「`golangci-lint run` 对代码进…」
+content/posts/go-sync/index.md	paragraphs	11/11 段不足 100 汉字，超过一半
+content/posts/go-sync/index.md	paragraphs	连续 3 段不足 100 汉字（14, 54, 18），起于「本文介绍 golang 中异步处理相关的知识。…」
+content/posts/go-test/index.md	density	小节「运行模式」有 403 汉字且缺少表格/列表/代码块/引用
+content/posts/go-test/index.md	paragraphs	12/14 段不足 100 汉字，超过一半
+content/posts/go-test/index.md	paragraphs	连续 4 段不足 100 汉字（12, 11, 11, 12），起于「执行结果中输入代码覆盖率：`go test ./…」
+content/posts/go-tools/index.md	paragraphs	13/13 段不足 100 汉字，超过一半
+content/posts/go-tools/index.md	paragraphs	连续 3 段不足 100 汉字（10, 27, 15），起于「golang 许多命令需要指定一组 packag…」
+content/posts/go-tools/index.md	paragraphs	连续 3 段不足 100 汉字（63, 19, 12），起于「如果导入路径包含一个或多个`...`通配符，则它…」
+content/posts/go-tools/index.md	paragraphs	连续 5 段不足 100 汉字（22, 37, 12, 93, 31），起于「Build 编译由导入路径命名的 package…」
+content/posts/go-zap/index.md	paragraphs	17/17 段不足 100 汉字，超过一半
+content/posts/go-zap/index.md	paragraphs	连续 4 段不足 100 汉字（52, 43, 21, 4），起于「AtomicLevel 可原子性的更改的动态日志…」
+content/posts/google-cloud/index.md	paragraphs	6/6 段不足 100 汉字，超过一半
+content/posts/grafana/index.md	paragraphs	6/6 段不足 100 汉字，超过一半
+content/posts/greenfield-storage-provider/index.md	density	小节「Task Queue」有 385 汉字且缺少表格/列表/代码块/引用
+content/posts/greenfield-storage-provider/index.md	paragraphs	52/55 段不足 100 汉字，超过一半
+content/posts/greenfield-storage-provider/index.md	paragraphs	连续 3 段不足 100 汉字（34, 39, 10），起于「在 Greenfield 链上成功创建 obje…」
+content/posts/greenfield-storage-provider/index.md	paragraphs	连续 3 段不足 100 汉字（76, 80, 61），起于「SP 需要首先通过在 Greenfield 区块…」
+content/posts/greenfield-storage-provider/index.md	paragraphs	连续 4 段不足 100 汉字（63, 33, 24, 45），起于「base 目录下的 GfSpBaseApp 实现…」
+content/posts/greenfield/data-storage/index.md	paragraphs	14/14 段不足 100 汉字，超过一半
+content/posts/greenfield/gas-fee/index.md	paragraphs	11/11 段不足 100 汉字，超过一半
+content/posts/greenfield/gas-fee/index.md	paragraphs	连续 3 段不足 100 汉字（11, 22, 31），起于「greenfield 在 app 启动过程中注册…」
+content/posts/greenfield/gas-fee/index.md	paragraphs	连续 4 段不足 100 汉字（18, 89, 45, 69），起于「在 Cosmos SDK 中， gas 指定单位…」
+content/posts/greenfield/permission/index.md	paragraphs	21/21 段不足 100 汉字，超过一半
+content/posts/greenfield/permission/index.md	paragraphs	连续 3 段不足 100 汉字（12, 37, 6），起于「Greenfield Storage 通过权限模…」
+content/posts/greenfield/permission/index.md	paragraphs	连续 3 段不足 100 汉字（80, 40, 16），起于「这些权限既链接到数据资源，也链接到有权访问这些资…」
+content/posts/greenfield/virtual-group/index.md	paragraphs	16/16 段不足 100 汉字，超过一半
+content/posts/greenfield/virtual-group/index.md	paragraphs	连续 6 段不足 100 汉字（47, 43, 30, 27, 58, 26），起于「GVG 可由任何 SP 自主创建，无需 Seco…」
+content/posts/grpc/index.md	paragraphs	4/5 段不足 100 汉字，超过一半
+content/posts/helm/index.md	paragraphs	23/23 段不足 100 汉字，超过一半
+content/posts/helm/index.md	paragraphs	连续 3 段不足 100 汉字（48, 44, 8），起于「Artifact Hub 使用 Chart.ya…」
+content/posts/helm/index.md	paragraphs	连续 4 段不足 100 汉字（29, 23, 60, 16），起于「为了将自己编写的 chart 可以分享给其他人使…」
+content/posts/hermes-architecture/index.md	paragraphs	17/19 段不足 100 汉字，超过一半
+content/posts/home/services-deloy/index.md	paragraphs	3/3 段不足 100 汉字，超过一半
+content/posts/home/services-guide/index.md	paragraphs	11/11 段不足 100 汉字，超过一半
+content/posts/hugo/index.md	paragraphs	17/17 段不足 100 汉字，超过一半
+content/posts/hugo/index.md	paragraphs	连续 3 段不足 100 汉字（43, 32, 15），起于「Hugo modules 是 Hugo 的核心构…」
+content/posts/husky/index.md	paragraphs	5/5 段不足 100 汉字，超过一半
+content/posts/ios-first-xcode-app/index.md	paragraphs	10/14 段不足 100 汉字，超过一半
+content/posts/ios-release-automation/index.md	paragraphs	8/14 段不足 100 汉字，超过一半
+content/posts/ios-testflight-upload/index.md	paragraphs	12/13 段不足 100 汉字，超过一半
+content/posts/iterm2/index.md	paragraphs	35/35 段不足 100 汉字，超过一半
+content/posts/js-packages/index.md	paragraphs	14/14 段不足 100 汉字，超过一半
+content/posts/js-packages/index.md	paragraphs	连续 3 段不足 100 汉字（11, 52, 12），起于「可通过命令 `npm config list` …」
+content/posts/json/index.md	paragraphs	3/3 段不足 100 汉字，超过一半
+content/posts/k3s-on-raspi/index.md	paragraphs	21/21 段不足 100 汉字，超过一半
+content/posts/k8s-dashboard/index.md	paragraphs	17/17 段不足 100 汉字，超过一半
+content/posts/k8s-dashboard/index.md	paragraphs	连续 3 段不足 100 汉字（34, 48, 10），起于「如果 dashboard 需要通过 apiser…」
+content/posts/k8s-on-raspi/index.md	paragraphs	50/50 段不足 100 汉字，超过一半
+content/posts/k8s-on-raspi/index.md	paragraphs	连续 4 段不足 100 汉字（4, 58, 56, 14），起于「[官方指南](https://kubernete…」
+content/posts/kate-polynomial-commitments-mandarin/index.md	density	小节「卡特承诺」有 366 汉字且缺少表格/列表/代码块/引用
+content/posts/kate-polynomial-commitments-mandarin/index.md	density	小节「可信设置」有 466 汉字且缺少表格/列表/代码块/引用
+content/posts/kate-polynomial-commitments-mandarin/index.md	density	小节「多重证明」有 475 汉字且缺少表格/列表/代码块/引用
+content/posts/kate-polynomial-commitments-mandarin/index.md	density	正文段落共 3526 汉字，超过 2800 上限
+content/posts/kate-polynomial-commitments-mandarin/index.md	paragraphs	39/51 段不足 100 汉字，超过一半
+content/posts/kate-polynomial-commitments-mandarin/index.md	paragraphs	连续 3 段不足 100 汉字（48, 98, 52），起于「事实上，我们可以用默克尔树来构造多项式承诺：回忆…」
+content/posts/kate-polynomial-commitments-mandarin/index.md	paragraphs	连续 3 段不足 100 汉字（50, 86, 94），起于「今天我想向你们介绍一下 Kate，Zaveruc…」
+content/posts/kate-polynomial-commitments-mandarin/index.md	paragraphs	连续 3 段不足 100 汉字（89, 95, 88），起于「目前为止我们学习了在一个秘密点 $s$ 的多项式…」
+content/posts/kate-polynomial-commitments-mandarin/index.md	paragraphs	连续 4 段不足 100 汉字（40, 99, 65, 55），起于「假设我们已有一个可信设置，使得对于一个秘密 $s…」
+content/posts/kate-polynomial-commitments-mandarin/index.md	paragraphs	连续 7 段不足 100 汉字（59, 8, 24, 23, 51, 35, 51），起于「现在我们假设已知 $p(X)$ 经过了所有的点，…」
+content/posts/keepass/index.md	paragraphs	13/13 段不足 100 汉字，超过一半
+content/posts/kubectl/index.md	paragraphs	4/4 段不足 100 汉字，超过一半
+content/posts/kzg-in-rollup/index.md	density	单段 221 汉字，超过 220：「在 zk-rollups 的情况下，我们希望证明…」
+content/posts/kzg-in-rollup/index.md	density	小节「什么是多项式承诺方案？它们为何有用？」有 405 汉字且缺少表格/列表/代码块/引用
+content/posts/kzg-in-rollup/index.md	density	正文段落共 2937 汉字，超过 2800 上限
+content/posts/kzg-in-rollup/index.md	paragraphs	27/39 段不足 100 汉字，超过一半
+content/posts/kzg-in-rollup/index.md	paragraphs	连续 3 段不足 100 汉字（10, 74, 31），起于「Scroll 的 zk-rollups 和以太坊…」
+content/posts/kzg-in-rollup/index.md	paragraphs	连续 3 段不足 100 汉字（39, 43, 42），起于「多项式是非常强大的工具，它们在很多不同领域都有应…」
+content/posts/kzg-in-rollup/index.md	paragraphs	连续 4 段不足 100 汉字（62, 92, 61, 29），起于「多项式承诺方案的点取值属性（point-eval…」
+content/posts/kzg/index.md	paragraphs	4/4 段不足 100 汉字，超过一半
+content/posts/leetcode/index.md	paragraphs	4/4 段不足 100 汉字，超过一半
+content/posts/lisk/index.md	paragraphs	4/4 段不足 100 汉字，超过一半
+content/posts/longhorn/index.md	paragraphs	6/6 段不足 100 汉字，超过一半
+content/posts/minikube/index.md	paragraphs	15/15 段不足 100 汉字，超过一半
+content/posts/nodejs/index.md	paragraphs	5/5 段不足 100 汉字，超过一半
+content/posts/openclaw-architecture/index.md	paragraphs	26/26 段不足 100 汉字，超过一半
+content/posts/openresty-starter/index.md	paragraphs	11/11 段不足 100 汉字，超过一半
+content/posts/polynomial/index.md	paragraphs	10/11 段不足 100 汉字，超过一半
+content/posts/polynomial/index.md	paragraphs	连续 4 段不足 100 汉字（43, 15, 53, 70），起于「以上是系数表示形式，系数序列确定多项式也就确定了…」
+content/posts/prettier/index.md	paragraphs	10/10 段不足 100 汉字，超过一半
+content/posts/private-repo/index.md	paragraphs	8/9 段不足 100 汉字，超过一半
+content/posts/private-repo/index.md	paragraphs	连续 3 段不足 100 汉字（57, 16, 48），起于「为了使用私有模块，通过在`GOPRIVATE`变…」
+content/posts/prometheus/index.md	paragraphs	56/56 段不足 100 汉字，超过一半
+content/posts/prometheus/index.md	paragraphs	连续 3 段不足 100 汉字（24, 23, 17），起于「可以看到 node-pod 是以 DaemonS…」
+content/posts/prometheus/index.md	paragraphs	连续 3 段不足 100 汉字（28, 81, 16），起于「抑制的概念是，如果某些其他警报已经触发，则抑制某…」
+content/posts/prometheus/index.md	paragraphs	连续 3 段不足 100 汉字（56, 65, 38），起于「分组将性质相似的警报归类到一个通知中。当许多系统…」
+content/posts/prometheus/index.md	paragraphs	连续 5 段不足 100 汉字（11, 48, 31, 30, 7），起于「在 Prometheus 中，用于暴露 metr…」
+content/posts/protobuf/index.md	paragraphs	11/12 段不足 100 汉字，超过一半
+content/posts/pull-docker-image/index.md	paragraphs	8/8 段不足 100 汉字，超过一半
+content/posts/raspi/index.md	paragraphs	16/16 段不足 100 汉字，超过一半
+content/posts/react/index.md	paragraphs	4/4 段不足 100 汉字，超过一半
+content/posts/rust-tools/index.md	paragraphs	25/25 段不足 100 汉字，超过一半
+content/posts/share-file/index.md	paragraphs	3/3 段不足 100 汉字，超过一半
+content/posts/smart-money/index.md	density	单段 228 汉字，超过 220：「追踪聪明钱，首先需要发现和寻找聪明钱，这就要投资…」
+content/posts/smart-money/index.md	density	小节「如何跟踪聪明钱？」有 507 汉字且缺少表格/列表/代码块/引用
+content/posts/ssh/index.md	paragraphs	8/8 段不足 100 汉字，超过一半
+content/posts/taiko/bridge/index.md	paragraphs	13/13 段不足 100 汉字，超过一半
+content/posts/taiko/bridge/index.md	paragraphs	连续 3 段不足 100 汉字（36, 31, 9），起于「此外，eth_getProof 还将生成一个 m…」
+content/posts/taiko/contracts/index.md	paragraphs	12/12 段不足 100 汉字，超过一半
+content/posts/taiko/core/index.md	paragraphs	27/28 段不足 100 汉字，超过一半
+content/posts/taiko/core/index.md	paragraphs	连续 3 段不足 100 汉字（7, 60, 28），起于「为什么需要 AnchorTransaction（…」
+content/posts/taiko/core/index.md	paragraphs	连续 4 段不足 100 汉字（37, 9, 8, 13），起于「`blocks` 保存了 proposed/pr…」
+content/posts/taiko/develop-env/index.md	paragraphs	6/6 段不足 100 汉字，超过一半
+content/posts/taiko/prover-pool/index.md	paragraphs	7/7 段不足 100 汉字，超过一半
+content/posts/typescript/index.md	paragraphs	6/6 段不足 100 汉字，超过一半
+content/posts/uses-3d-room/index.md	paragraphs	19/22 段不足 100 汉字，超过一半
+content/posts/vscode/index.md	paragraphs	10/10 段不足 100 汉字，超过一半
+content/posts/vscode/index.md	paragraphs	连续 3 段不足 100 汉字（29, 4, 41），起于「poetry 安装在 `~/.local/bin…」
+content/posts/wifi/index.md	paragraphs	18/18 段不足 100 汉字，超过一半
+content/posts/wifi/index.md	paragraphs	连续 3 段不足 100 汉字（22, 21, 2），起于「如果所连接的网络没有加密，则可以轻松地直接连接：…」
+content/posts/zsh/index.md	paragraphs	9/9 段不足 100 汉字，超过一半
