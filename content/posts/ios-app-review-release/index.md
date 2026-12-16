@@ -40,6 +40,8 @@ tags: ["ios", "app-review", "app-store-connect", "release"]
 
 后台显示的必填校验只是其中一部分。它能发现空字段，通常不能替你判断演示密码实际能不能登录，或第一张截图是不是放错语言。可按[正式提交流程](https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/submit-an-app/)操作，检查版本是否已关联正确构建，并完成实际“提交审核”，不要只停在保存资料或加入待提交列表。
 
+![版本关联正确构建后，保存资料、加入待提交列表，再实际提交审核，进入等待审核。](review-submit-flow.svg)
+
 ## 选好审核通过后的动作
 
 提交时还要选发布方式：手动发布、审核通过后自动发布，或通过且不早于指定日期发布。首次上线想再做一次确认，可以选择手动发布，但要记得审核通过后还有一步。“指定日期”不能保证 Apple 一定在那之前完成审核。发布选项的含义见[官方发布方式说明](https://developer.apple.com/help/app-store-connect/manage-your-apps-availability/select-an-app-store-version-release-option/)。
