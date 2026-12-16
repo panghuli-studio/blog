@@ -34,14 +34,6 @@ tags: ["ios", "testflight", "app-store-connect", "distribution"]
 
 上传工具成功，只证明传输流程完成。到 App Store Connect 的 TestFlight 中查找这次的版本和构建号，确认 Apple 已完成处理，查看是否还有出口合规或其他待处理提示。
 
-```text
-Xcode 归档完成
-  → 上传完成
-  → Apple 处理完成
-  → 满足测试条件
-  → 测试者可以安装
-```
-
 没有看到构建时，先核对账号、应用、版本和处理状态。邮箱里的处理失败通知或后台具体错误，往往比上传进度条更有诊断价值。
 
 ## 内部和外部测试怎么选
