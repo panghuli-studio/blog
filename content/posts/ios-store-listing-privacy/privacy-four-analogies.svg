@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="407" viewBox="0 0 1000 582" role="img" aria-labelledby="t d">
+<title id="t">四种隐私的生活类比：隐私政策像店门口的顾客须知，商店隐私标签像食品配料表，系统权限说明像维修师傅进卧室前说明原因，隐私清单像交给质检部门供机器核对、不向顾客展示的原料清单。</title>
+<desc id="d">四种隐私的生活类比：隐私政策像店门口的顾客须知，商店隐私标签像食品配料表，系统权限说明像维修师傅进卧室前说明原因，隐私清单像交给质检部门供机器核对、不向顾客展示的原料清单。</desc>
+<metadata id="blog-figure-spec">{&quot;template&quot;: &quot;analogy&quot;, &quot;alt&quot;: &quot;四种隐私的生活类比：隐私政策像店门口的顾客须知，商店隐私标签像食品配料表，系统权限说明像维修师傅进卧室前说明原因，隐私清单像交给质检部门供机器核对、不向顾客展示的原料清单。&quot;, &quot;cards&quot;: [{&quot;id&quot;: &quot;policy&quot;, &quot;kind&quot;: &quot;folder&quot;, &quot;title&quot;: &quot;店门口的顾客须知&quot;, &quot;lines&quot;: [&quot;贴给进店顾客看&quot;, &quot;对应：隐私政策&quot;], &quot;fill&quot;: &quot;illus_blue&quot;}, {&quot;id&quot;: &quot;label&quot;, &quot;kind&quot;: &quot;folder&quot;, &quot;title&quot;: &quot;食品包装配料表&quot;, &quot;lines&quot;: [&quot;对应：商店隐私标签&quot;, &quot;Apple 也称为&quot;, &quot;“营养标签”&quot;], &quot;fill&quot;: &quot;illus_mint&quot;}, {&quot;id&quot;: &quot;permission&quot;, &quot;kind&quot;: &quot;key&quot;, &quot;title&quot;: &quot;维修师傅进卧室&quot;, &quot;lines&quot;: [&quot;进去前先说明原因&quot;, &quot;对应：系统权限说明&quot;], &quot;fill&quot;: &quot;illus_photo&quot;}, {&quot;id&quot;: &quot;manifest&quot;, &quot;kind&quot;: &quot;folder&quot;, &quot;title&quot;: &quot;质检部门原料清单&quot;, &quot;lines&quot;: [&quot;对应：隐私清单&quot;, &quot;给机器核对&quot;, &quot;不给顾客看&quot;], &quot;fill&quot;: &quot;illus_blue&quot;}]}</metadata>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10Z" fill="#2b2d3a"/></marker><style>text{font-family:PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, sans-serif;text-anchor:middle}.t{font-size:41px;font-weight:600;fill:#2b2d3a}.n{font-size:36px;font-weight:400;fill:#5b5f73}.l{font-size:33px;font-weight:400;fill:#5b5f73}</style></defs>
+<rect width="1000" height="582" rx="10" fill="#f4f4f5"/>
+<rect x="24.0" y="24.0" width="464.0" height="257.0" rx="10" fill="#ffffff"/><path d="M24.0 84.0V34.0Q24.0 24.0 34.0 24.0H478.0Q488.0 24.0 488.0 34.0V84.0Z" fill="#cfe3ff"/><path d="M228.0 38.0H246.0L252.0 44.0H284.0V72.0H228.0Z" fill="#ffffff" stroke="#2b2d3a" stroke-width="2" stroke-linejoin="round"/><rect x="24.0" y="24.0" width="464.0" height="257.0" rx="10" fill="none" stroke="#2b2d3a" stroke-width="2"/>
+<text x="256.0" y="130.1" class="t">店门口的顾客须知</text>
+<text x="256.0" y="176.7" class="n">贴给进店顾客看</text>
+<text x="256.0" y="221.7" class="n">对应：隐私政策</text>
+<rect x="512.0" y="24.0" width="464.0" height="257.0" rx="10" fill="#ffffff"/><path d="M512.0 84.0V34.0Q512.0 24.0 522.0 24.0H966.0Q976.0 24.0 976.0 34.0V84.0Z" fill="#d5f0e3"/><path d="M716.0 38.0H734.0L740.0 44.0H772.0V72.0H716.0Z" fill="#ffffff" stroke="#2b2d3a" stroke-width="2" stroke-linejoin="round"/><rect x="512.0" y="24.0" width="464.0" height="257.0" rx="10" fill="none" stroke="#2b2d3a" stroke-width="2"/>
+<text x="744.0" y="130.1" class="t">食品包装配料表</text>
+<text x="744.0" y="176.7" class="n">对应：商店隐私标签</text>
+<text x="744.0" y="221.7" class="n">Apple 也称为</text>
+<text x="744.0" y="266.7" class="n">“营养标签”</text>
+<rect x="24.0" y="301.0" width="464.0" height="257.0" rx="10" fill="#ffffff"/><path d="M24.0 361.0V311.0Q24.0 301.0 34.0 301.0H478.0Q488.0 301.0 488.0 311.0V361.0Z" fill="#d9dbe6"/><circle cx="234.0" cy="331.0" r="12" fill="#ffffff" stroke="#2b2d3a" stroke-width="3"/><path d="M246.0 331.0H286.0M276.0 331.0V341.0M284.0 331.0V338.0" stroke="#2b2d3a" stroke-width="3" stroke-linecap="round"/><rect x="24.0" y="301.0" width="464.0" height="257.0" rx="10" fill="none" stroke="#2b2d3a" stroke-width="2"/>
+<text x="256.0" y="407.1" class="t">维修师傅进卧室</text>
+<text x="256.0" y="453.7" class="n">进去前先说明原因</text>
+<text x="256.0" y="498.7" class="n">对应：系统权限说明</text>
+<rect x="512.0" y="301.0" width="464.0" height="257.0" rx="10" fill="#ffffff"/><path d="M512.0 361.0V311.0Q512.0 301.0 522.0 301.0H966.0Q976.0 301.0 976.0 311.0V361.0Z" fill="#cfe3ff"/><path d="M716.0 315.0H734.0L740.0 321.0H772.0V349.0H716.0Z" fill="#ffffff" stroke="#2b2d3a" stroke-width="2" stroke-linejoin="round"/><rect x="512.0" y="301.0" width="464.0" height="257.0" rx="10" fill="none" stroke="#2b2d3a" stroke-width="2"/>
+<text x="744.0" y="407.1" class="t">质检部门原料清单</text>
+<text x="744.0" y="453.7" class="n">对应：隐私清单</text>
+<text x="744.0" y="498.7" class="n">给机器核对</text>
+<text x="744.0" y="543.7" class="n">不给顾客看</text>
+</svg>
