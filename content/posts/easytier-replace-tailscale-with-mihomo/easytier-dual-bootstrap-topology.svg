@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" width="700" height="322" role="img" aria-label="EasyTier 双公网引导与中继兜底组网拓扑">
+  <defs>
+    <marker id="arrow-line" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#4f5d75"/>
+    </marker>
+    <marker id="arrow-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#eb6c36"/>
+    </marker>
+  </defs>
+
+  <style>
+    .font-base { font-family: PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, sans-serif; }
+    .group-title { font-size: 20px; font-weight: 600; fill: #7a8399; }
+    .box-title { font-size: 23px; font-weight: 600; fill: #2d3142; }
+    .box-body { font-size: 20px; font-weight: 400; fill: #7a8399; }
+    .label { font-size: 18px; font-weight: 400; fill: #7a8399; }
+    .label-accent { font-size: 18px; font-weight: 600; fill: #eb6c36; }
+    .legend-title { font-size: 18px; font-weight: 600; fill: #2d3142; }
+  </style>
+
+  <rect x="0" y="0" width="1000" height="460" rx="10" fill="#f5f5f5"/>
+
+  <rect x="24" y="24" width="376" height="350" rx="10" fill="#f5f5f5" stroke="#4f5d75" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="44" y="58" class="font-base group-title">国内端节点（关闭中继转发）</text>
+
+  <rect x="44" y="82" width="336" height="118" rx="10" fill="#ffffff" stroke="#4f5d75" stroke-width="2"/>
+  <text x="212" y="120" text-anchor="middle" class="font-base box-title">家庭常驻节点（Mac / Linux）</text>
+  <text x="212" y="152" text-anchor="middle" class="font-base box-body">fd00:100::2 ~ ::4 · MTU 1400</text>
+  <text x="212" y="182" text-anchor="middle" class="font-base box-body">物理网卡直出 UDP，仅作端节点</text>
+
+  <rect x="44" y="232" width="336" height="118" rx="10" fill="#ffffff" stroke="#4f5d75" stroke-width="2"/>
+  <text x="212" y="270" text-anchor="middle" class="font-base box-title">移动笔记本（macOS 客户端）</text>
+  <text x="212" y="302" text-anchor="middle" class="font-base box-body">fd00:100::6 · 按需启停</text>
+  <text x="212" y="332" text-anchor="middle" class="font-base box-body">定时向系统登记 IPv6 可用状态</text>
+
+  <rect x="600" y="24" width="376" height="350" rx="10" fill="#f5f5f5" stroke="#4f5d75" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="620" y="58" class="font-base group-title">海外双引导与中继（UDP 51828）</text>
+
+  <rect x="620" y="82" width="336" height="118" rx="10" fill="#f3e9e5" stroke="#eb6c36" stroke-width="2.5"/>
+  <text x="788" y="120" text-anchor="middle" class="font-base box-title">us-vps（主引导 + 中继兜底）</text>
+  <text x="788" y="152" text-anchor="middle" class="font-base box-body">fd00:100::8 · 203.0.113.10</text>
+  <text x="788" y="182" text-anchor="middle" class="font-base box-body">承接节点发现与弱网中继转发</text>
+
+  <rect x="620" y="232" width="336" height="118" rx="10" fill="#f3e9e5" stroke="#eb6c36" stroke-width="2.5"/>
+  <text x="788" y="270" text-anchor="middle" class="font-base box-title">eu-vps（冗余引导 + 中继）</text>
+  <text x="788" y="302" text-anchor="middle" class="font-base box-body">fd00:100::9 · 198.51.100.20</text>
+  <text x="788" y="332" text-anchor="middle" class="font-base box-body">与 us-vps 互为热备，消除单点</text>
+
+  <line x1="400" y1="141" x2="594" y2="141" stroke="#eb6c36" stroke-width="2.5" marker-end="url(#arrow-accent)"/>
+  <text x="500" y="124" text-anchor="middle" class="font-base label-accent">优先直连 P2P UDP</text>
+
+  <line x1="400" y1="291" x2="594" y2="291" stroke="#4f5d75" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow-line)"/>
+  <text x="500" y="274" text-anchor="middle" class="font-base label">丢包或打洞受阻</text>
+  <text x="500" y="316" text-anchor="middle" class="font-base label">quality_first 切中继</text>
+
+  <line x1="788" y1="200" x2="788" y2="226" stroke="#4f5d75" stroke-width="2" marker-end="url(#arrow-line)"/>
+  <text x="838" y="220" text-anchor="middle" class="font-base label">互为热备</text>
+
+  <line x1="24" y1="398" x2="976" y2="398" stroke="#e1e1e3" stroke-width="2"/>
+  <text x="24" y="436" class="font-base legend-title">图例</text>
+
+  <rect x="84" y="418" width="28" height="22" rx="4" fill="#ffffff" stroke="#4f5d75" stroke-width="2"/>
+  <text x="122" y="436" class="font-base label">端节点</text>
+
+  <rect x="218" y="418" width="28" height="22" rx="4" fill="#f3e9e5" stroke="#eb6c36" stroke-width="2.5"/>
+  <text x="256" y="436" class="font-base label">引导与中继节点</text>
+
+  <line x1="422" y1="429" x2="462" y2="429" stroke="#eb6c36" stroke-width="2.5" marker-end="url(#arrow-accent)"/>
+  <text x="474" y="436" class="font-base label">主路径（P2P 直连）</text>
+
+  <line x1="680" y1="429" x2="720" y2="429" stroke="#4f5d75" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow-line)"/>
+  <text x="732" y="436" class="font-base label">降级路径（中继兜底）</text>
+</svg>
