@@ -12,10 +12,10 @@
 
 1. 发布已验证的新域名配置到 `main`，等待 Pages 构建成功。
 2. 将 `panghuli-studio/blog` 的 Pages 自定义域名改成 `blog.panghuli.tech`。本仓库通过 Actions 发布，根目录 `CNAME` 仅记录目标域名，实际绑定由 Pages API 或设置页维护。
-3. 在 `panghuli.tech` 创建 `blog` CNAME，目标为 `panghuli-studio.github.io`，启用 Cloudflare 代理。按新区域的回源加密模式验证与 GitHub Pages 的实际互通；使用严格模式前确认源站证书覆盖新域名。
+3. 在 `panghuli.tech` 创建 `blog` CNAME，目标为 `panghuli-studio.github.io`。首次签发 GitHub Pages 源站证书时先使用仅 DNS 模式，以公共解析器确认记录已传播；待源站证书覆盖新域名且 HTTPS 实测通过后，再启用 Cloudflare 代理。保持区域的严格回源校验。若初次绑定时 DNS 尚未传播，且数分钟后证书仍未创建，按 GitHub 官方排障步骤移除并重新保存一次自定义域名，重启签发流程；分别检查 Pages 域名诊断、证书状态与真实 HTTPS 响应。
 4. 从 `workers/visitor-stats/wrangler.toml` 发布统计 Worker，将路由和 `ALLOWED_HOST` 切到新域名。保留现有 D1 绑定与 `HASH_SALT` secret；更换盐值会改变独立访客去重结果。先核对 secret 存在，仅部署配置与代码，不重建数据库。
 5. 验证新站及统计接口后，将旧区域中仅匹配 `blog.panghuli.cn` 的 HTTP 转 HTTPS 规则替换为下方跨域规则，保留其他规则。保留旧域名代理解析供跳转使用。
-6. 为新域名的 HTTP 请求配置到自身 HTTPS 的跳转，保留路径和查询参数。
+6. 核对新区域已开启 HTTP 转 HTTPS；已有区域级配置时复用现有设置，验证路径和查询参数保留。
 
 旧域名 Cloudflare 单条重定向规则：
 
@@ -49,3 +49,5 @@
 
 - [GitHub Pages 自定义域名设置](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site)
 - [Cloudflare 跨域重定向示例](https://developers.cloudflare.com/rules/url-forwarding/single-redirects/examples/redirect-all-requests-to-different-domain/)
+
+- [GitHub Pages 源站证书签发与排障](https://docs.github.com/en/pages/getting-started-with-github-pages/securing-your-github-pages-site-with-https)
