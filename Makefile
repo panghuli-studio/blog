@@ -21,7 +21,7 @@ fixit: ## 启动 FixIt 子域名开发服务器
 	npm run dev -- --port 1314
 
 build-fixit: ## 构建 FixIt 子域名
-	npm run build -- --baseURL https://fixit.blog.panghuli.cn/
+	npm run build -- --baseURL https://fixit.blog.panghuli.tech/
 
 check: ## 检查脚本、更新提醒和站点配置
 	shellcheck --severity=warning *.sh

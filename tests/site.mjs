@@ -36,7 +36,7 @@ try {
   await page.goto(base, { waitUntil: 'networkidle' });
   assert.equal(await page.title(), "phenix3443's blog");
   assert.equal(await page.locator('html').getAttribute('lang'), 'zh-CN');
-  assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'), 'https://blog.panghuli.cn/');
+  assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'), 'https://blog.panghuli.tech/');
   assert.equal(await page.locator('.summary').count(), 10);
   assert.ok(await page.locator('.contribution-graph').count() > 0);
   assert.equal(await page.locator('.home-profile').getAttribute('data-fullscreen') !== null, true);
@@ -140,21 +140,21 @@ try {
   assert.match(await page.locator('h1').innerText(), /OpenClaw/i);
 
   const statsContext = await browser.newContext();
-  await statsContext.route('https://blog.panghuli.cn/**', async route => {
+  await statsContext.route('https://blog.panghuli.tech/**', async route => {
     const url = new URL(route.request().url());
     const response = await statsContext.request.get(base + url.pathname + url.search);
     await route.fulfill({ response });
   });
   const fixtureCounts = { page_pv: 11, page_uv: 7, today_pv: 30, today_uv: 19, site_pv: 1000, site_uv: 300 };
   let counterLoads = 0;
-  await statsContext.route('https://blog.panghuli.cn/api/visitor-stats', route => {
+  await statsContext.route('https://blog.panghuli.tech/api/visitor-stats', route => {
     counterLoads += 1;
     assert.equal(route.request().method(), 'POST');
     return route.fulfill({ contentType: 'application/json', body: JSON.stringify(fixtureCounts) });
   });
   const statsPage = await statsContext.newPage();
   for (const path of ['/', '/posts/cryptography-in-blockchain/']) {
-    await statsPage.goto('https://blog.panghuli.cn' + path, { waitUntil: 'networkidle' });
+    await statsPage.goto('https://blog.panghuli.tech' + path, { waitUntil: 'networkidle' });
     for (const id of ['site_uv', 'site_pv']) {
       assert.equal(await statsPage.locator(`#header-desktop .header-stats-pill #visitor_${id}`).count(), 1);
       assert.equal(await statsPage.locator(`#header-desktop .header-stats-pill #visitor_${id}`).innerText(), String(fixtureCounts[id]));

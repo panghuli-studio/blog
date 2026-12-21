@@ -1,12 +1,12 @@
 #!/bin/bash
 
 echo "=========================================="
-echo "  blog.panghuli.cn DNS 检查脚本"
+echo "  blog.panghuli.tech DNS 检查脚本"
 echo "=========================================="
 echo ""
 
 echo "1️⃣  检查 Cloudflare DNS 解析..."
-CLOUDFLARE_RESULT=$(dig blog.panghuli.cn @1.1.1.1 +short 2>/dev/null)
+CLOUDFLARE_RESULT=$(dig blog.panghuli.tech @1.1.1.1 +short 2>/dev/null)
 if [ -z "$CLOUDFLARE_RESULT" ]; then
 	echo "   ❌ 无法解析（NXDOMAIN 或空结果）"
 else
@@ -20,7 +20,7 @@ fi
 echo ""
 
 echo "2️⃣  检查 Google DNS 解析..."
-GOOGLE_RESULT=$(dig blog.panghuli.cn @8.8.8.8 +short 2>/dev/null)
+GOOGLE_RESULT=$(dig blog.panghuli.tech @8.8.8.8 +short 2>/dev/null)
 if [ -z "$GOOGLE_RESULT" ]; then
 	echo "   ❌ 无法解析"
 else
@@ -30,11 +30,11 @@ echo ""
 
 echo "3️⃣  检查完整 DNS 记录..."
 echo "   CNAME 记录:"
-dig blog.panghuli.cn @1.1.1.1 +noall +answer 2>/dev/null | grep -E "CNAME|A"
+dig blog.panghuli.tech @1.1.1.1 +noall +answer 2>/dev/null | grep -E "CNAME|A"
 echo ""
 
 echo "4️⃣  检查 HTTPS 连接..."
-HTTPS_RESULT=$(curl -I -s -m 5 https://blog.panghuli.cn 2>&1 | head -1)
+HTTPS_RESULT=$(curl -I -s -m 5 https://blog.panghuli.tech 2>&1 | head -1)
 if [[ $HTTPS_RESULT =~ "HTTP" ]]; then
 	echo "   ✅ HTTPS 连接成功: $HTTPS_RESULT"
 else
@@ -52,7 +52,7 @@ fi
 echo ""
 
 echo "6️⃣  检查 Nameservers..."
-NS_RESULT=$(dig NS panghuli.cn @8.8.8.8 +short 2>/dev/null | head -2)
+NS_RESULT=$(dig NS panghuli.tech @8.8.8.8 +short 2>/dev/null | head -2)
 if [ -z "$NS_RESULT" ]; then
 	echo "   ⚠️  无法查询 Nameservers"
 else

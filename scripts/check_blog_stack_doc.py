@@ -12,7 +12,7 @@ import sys
 from pathlib import Path
 
 STACK_DOC_PATH = "content/posts/blog-tech-stack/index.md"
-STACK_DOC_URL = "https://blog.panghuli.cn/posts/blog-tech-stack/"
+STACK_DOC_URL = "https://blog.panghuli.tech/posts/blog-tech-stack/"
 SKIP_ENV_VAR = "SKIP_BLOG_STACK_DOC_CHECK"
 
 EXACT_STACK_FILES = {
