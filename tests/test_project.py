@@ -11,8 +11,8 @@ ROOT = Path(__file__).resolve().parents[1]
 class ProjectChecks(unittest.TestCase):
     def test_theme_configuration(self):
         for environment, domain in {
-            "production": "blog.panghuli.cn",
-            "development": "blog.panghuli.cn",
+            "production": "blog.panghuli.tech",
+            "development": "blog.panghuli.tech",
         }.items():
             with self.subTest(environment=environment):
                 result = subprocess.run(

@@ -9,7 +9,7 @@ import unittest
 from urllib.parse import unquote, urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-SITE = "https://blog.panghuli.cn"
+SITE = "https://blog.panghuli.tech"
 
 
 def robots_allows(robots, agent, path):

@@ -1,7 +1,9 @@
 # Google 索引维护
 
-站点地图入口为 `https://blog.panghuli.cn/sitemap.xml`，它引用中文与英文子站点地图。
-在 Search Console 的 `sc-domain:panghuli.cn` 资源中提交此完整网址；以后由 Google 定期读取，无需每次发布重复提交。
+站点地图入口为 `https://blog.panghuli.tech/sitemap.xml`，它引用中文与英文子站点地图。
+切换域名后，在 Search Console 的 `sc-domain:panghuli.tech` 资源中验证所有权并提交此完整网址；以后由 Google 定期读取，无需每次发布重复提交。旧域名资源保留，用于观察迁移抓取和重定向。
+
+域名切换步骤与验收见 [域名迁移](domain-migration.md)。
 
 ## 保持旧网址可用
 

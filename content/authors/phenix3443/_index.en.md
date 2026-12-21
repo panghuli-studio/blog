@@ -5,6 +5,6 @@ social:
   github: phenix3443
   twitter: phenix3443
   email: phenix3443@gmail.com
-  website: https://blog.panghuli.cn/
+  website: https://blog.panghuli.tech/
   paypal:
 ---

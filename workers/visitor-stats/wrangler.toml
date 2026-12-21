@@ -3,11 +3,11 @@ main = "src/index.js"
 compatibility_date = "2026-06-01"
 
 routes = [
-  { pattern = "blog.panghuli.cn/api/visitor-stats*", zone_name = "panghuli.cn" }
+  { pattern = "blog.panghuli.tech/api/visitor-stats*", zone_name = "panghuli.tech" }
 ]
 
 [vars]
-ALLOWED_HOST = "blog.panghuli.cn"
+ALLOWED_HOST = "blog.panghuli.tech"
 
 [[d1_databases]]
 binding = "DB"
