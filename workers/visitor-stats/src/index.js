@@ -99,7 +99,7 @@ export async function handleRequest(request, env, options = {}) {
     return jsonResponse({ error: "method_not_allowed" }, 405);
   }
 
-  const allowedHost = env.ALLOWED_HOST || "blog.panghuli.cn";
+  const allowedHost = env.ALLOWED_HOST || "blog.panghuli.tech";
   if (!isAllowedOrigin(request, allowedHost)) {
     return jsonResponse({ error: "forbidden_origin" }, 403);
   }

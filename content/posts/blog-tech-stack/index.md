@@ -1,6 +1,6 @@
 ---
 title: "这个博客是如何搭建的：Hugo、FixIt、Cloudflare Workers 与自动化测试"
-description: "拆解 blog.panghuli.cn 的完整技术栈与工程实践：Hugo 与 FixIt 主题定制、Cloudflare Workers + D1 自建统计、原生中英双语、Canvas 科学星空背景与 Playwright 全站回归测试。"
+description: "拆解 blog.panghuli.tech 的完整技术栈与工程实践：Hugo 与 FixIt 主题定制、Cloudflare Workers + D1 自建统计、原生中英双语、Canvas 科学星空背景与 Playwright 全站回归测试。"
 slug: blog-tech-stack
 date: 2026-12-12T10:30:00+08:00
 hidden: false
@@ -44,7 +44,7 @@ tags: ["hugo", "blog", "cloudflare", "playwright", "static-site"]
 
 现在本站把统计完全收归自有：
 
-1. **边缘接口**：在仓库的 `workers/visitor-stats/` 下维护一个轻量的 Cloudflare Worker，绑定到同源路径 `https://blog.panghuli.cn/api/visitor-stats`。同源请求既规避了跨域预检，也不会被多数广告拦截器误杀。
+1. **边缘接口**：在仓库的 `workers/visitor-stats/` 下维护一个轻量的 Cloudflare Worker，绑定到同源路径 `https://blog.panghuli.tech/api/visitor-stats`。同源请求既规避了跨域预检，也不会被多数广告拦截器误杀。
 2. **持久化存储**：底层使用 Cloudflare D1（边缘 SQLite），记录全站独立访客（UV）、总浏览量（PV）与单页阅读数。
 3. **成本与稳定性**：个人博客的日请求量远低于 Cloudflare Workers 与 D1 的免费额度，实际运行成本为零，且数据完全掌握在自己手里。
 

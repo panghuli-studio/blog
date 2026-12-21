@@ -72,7 +72,7 @@ test("normalizePath cleans query, duplicates, and trailing slash", () => {
   assert.equal(normalizePath("/posts/openclaw-architecture?ref=1#top"), "/posts/openclaw-architecture/");
   assert.equal(normalizePath("//posts//hermes-architecture/"), "/posts/hermes-architecture/");
   assert.equal(normalizePath("/"), "/");
-  assert.equal(normalizePath("https://blog.panghuli.cn/about"), "/about/");
+  assert.equal(normalizePath("https://blog.panghuli.tech/about"), "/about/");
 });
 
 test("shanghaiDay uses UTC+8 calendar date", () => {
@@ -88,13 +88,13 @@ test("isLikelyBot filters crawlers and allows browsers", () => {
 });
 
 test("handleRequest tracks PV/UV accurately across visitors, pages, and bots", async () => {
-  const env = { DB: createMockDb(), ALLOWED_HOST: "blog.panghuli.cn", HASH_SALT: "test-salt" };
+  const env = { DB: createMockDb(), ALLOWED_HOST: "blog.panghuli.tech", HASH_SALT: "test-salt" };
   const now = new Date("2026-12-11T17:00:00Z");
   const browserUA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/130.0.0.0 Safari/537.36";
 
-  const post = (path, ip, ua = browserUA, origin = "https://blog.panghuli.cn") =>
+  const post = (path, ip, ua = browserUA, origin = "https://blog.panghuli.tech") =>
     handleRequest(
-      new Request("https://blog.panghuli.cn/api/visitor-stats", {
+      new Request("https://blog.panghuli.tech/api/visitor-stats", {
         method: "POST",
         headers: {
           "content-type": "application/json",

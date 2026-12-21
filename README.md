@@ -5,9 +5,9 @@
 
 # 博客
 
-**blog.panghuli.cn 的源码。中文技术博客，用 Hugo 和 FixIt 主题构建，推送到 main 后自动发布。**
+**blog.panghuli.tech 的源码。中文技术博客，用 Hugo 和 FixIt 主题构建，推送到 main 后自动发布。**
 
-<a href="https://blog.panghuli.cn/">博客首页</a> · <a href="#quick-start">快速开始</a> · <a href="#usage">写文章</a> · <a href="#development">开发</a> · <a href="#documentation">文档</a> · <a href="https://github.com/panghuli-studio/blog/issues">问题反馈</a>
+<a href="https://blog.panghuli.tech/">博客首页</a> · <a href="#quick-start">快速开始</a> · <a href="#usage">写文章</a> · <a href="#development">开发</a> · <a href="#documentation">文档</a> · <a href="https://github.com/panghuli-studio/blog/issues">问题反馈</a>
 
 <a href="https://github.com/panghuli-studio/blog/actions/workflows/check.yml"><img src="https://github.com/panghuli-studio/blog/actions/workflows/check.yml/badge.svg" alt="Check site"></a>
 <a href="https://github.com/panghuli-studio/blog/actions/workflows/hugo.yml"><img src="https://github.com/panghuli-studio/blog/actions/workflows/hugo.yml/badge.svg" alt="Deploy Hugo site to Pages"></a>
@@ -19,7 +19,7 @@
 
 ## 项目介绍
 
-<https://blog.panghuli.cn/> 的源码。中文技术博客，用 [Hugo](https://gohugo.io/) 和 [FixIt](https://github.com/hugo-fixit/FixIt) 主题构建，推送到 `main` 后自动发布。
+<https://blog.panghuli.tech/> 的源码。中文技术博客，用 [Hugo](https://gohugo.io/) 和 [FixIt](https://github.com/hugo-fixit/FixIt) 主题构建，推送到 `main` 后自动发布。
 
 <a id="quick-start"></a>
 
@@ -90,7 +90,8 @@ hugo new content posts/<slug>/index.md
 ### 发布
 
 - 推送到 `main` 且改动涉及站点内容、模板、配置或依赖时，`.github/workflows/hugo.yml` 构建站点并发布到 GitHub Pages。也可以在 Actions 页面手动运行。
-- 域名 `blog.panghuli.cn` 的 DNS 和 HTTPS 由 Cloudflare 提供，回源到 GitHub Pages。
+- 域名 `blog.panghuli.tech` 的 DNS 和 HTTPS 由 Cloudflare 提供，回源到 GitHub Pages。
+- 从旧域名切换的线上操作和验收见 [域名迁移](docs/domain-migration.md)。Actions 发布时 `CNAME` 文件不参与域名绑定，须同步修改 Pages 设置。
 - 发布失败先看 Actions 里的 `Deploy Hugo site to Pages`；构建成功但站点打不开，查 Cloudflare 的 DNS 记录和仓库 Pages 设置里的自定义域名。
 - `.github/workflows/check-hugo-release.yml` 每周检查 Hugo 新版本，有新版时开 Issue 提醒，不自动升级。
 
