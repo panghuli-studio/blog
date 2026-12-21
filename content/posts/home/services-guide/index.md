@@ -105,7 +105,7 @@ tags: ["self-hosted", "network-architecture", "nas"]
 
 ## 2026 演进：当前存储、网络与远端资源
 
-随着自托管服务逐步增多，家庭生产集群已从早期树莓派 4B 演进到以 `mini-m4` 为核心的本地与远端混合架构，运维编排统一收敛到 Ansible + Flux CD（GitOps）+ Tailscale 网格组网。
+家庭服务最早跑在树莓派 4B 上，现在由 Mac mini M4 Pro 承载生产集群。家里、办公室和云端的主机通过 EasyTier 组建 IPv6 内网。Ansible 负责配置主机，Flux CD 将 Git 仓库中的部署清单同步到集群。
 
 ### 本地生产存储（7 TB NVMe + 12 TB 冷备）
 
