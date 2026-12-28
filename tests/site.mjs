@@ -34,12 +34,6 @@ try {
   const screenshots = join(tmpdir(), 'blog-fixit-validation');
   await mkdir(screenshots, { recursive: true });
   await page.goto(base, { waitUntil: 'networkidle' });
-  assert.equal(await page.title(), "phenix3443's blog");
-  assert.equal(await page.locator('html').getAttribute('lang'), 'zh-CN');
-  assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'), 'https://blog.panghuli.tech/');
-  assert.equal(await page.locator('.summary').count(), 10);
-  assert.ok(await page.locator('.contribution-graph').count() > 0);
-  assert.equal(await page.locator('.home-profile').getAttribute('data-fullscreen') !== null, true);
   const statisticIds = ['site_uv', 'site_pv'];
   for (const id of statisticIds) {
     assert.equal(await page.locator(`#header-desktop .header-stats-pill #visitor_${id}`).count(), 1);

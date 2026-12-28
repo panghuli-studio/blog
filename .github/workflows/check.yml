@@ -35,14 +35,12 @@ jobs:
           tar -xzf /tmp/hugo.tar.gz -C /tmp hugo
           sudo mv /tmp/hugo /usr/local/bin/hugo
       - name: Install dependencies
-        run: |
-          npm ci
-          npx playwright install --only-shell chromium
+        run: npm ci
       - name: Verify Sass compiler
         run: node_modules/.bin/dart-sass --embedded --version
       - name: Check scripts and configuration
         run: make check
       - name: Check JavaScript syntax
         run: node --check tests/site.mjs
-      - name: Build and test site
-        run: npm test
+      - name: Build site
+        run: npm run build

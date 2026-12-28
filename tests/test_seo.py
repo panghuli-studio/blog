@@ -69,6 +69,26 @@ class HeadParser(HTMLParser):
             self._json_ld = None
 
 
+class HomeParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.lang = None
+        self.summaries = 0
+        self.graph = self.fullscreen = False
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        classes = attrs.get("class", "").split()
+        if tag == "html":
+            self.lang = attrs.get("lang")
+        if "summary" in classes:
+            self.summaries += 1
+        if "contribution-graph" in classes:
+            self.graph = True
+        if "home-profile" in classes and "data-fullscreen" in attrs:
+            self.fullscreen = True
+
+
 class SeoChecks(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -164,6 +184,17 @@ class SeoChecks(unittest.TestCase):
                 self.assertEqual(page.canonicals, [url])
                 self.assertEqual(page.h1, 1)
                 self.assertNotIn("noindex", page.meta.get("robots", ""))
+
+    def test_home_metadata_and_structure(self):
+        html = (self.public / "index.html").read_text()
+        home = HomeParser()
+        home.feed(html)
+        self.assertEqual(home.lang, "zh-CN")
+        self.assertIn("<title>phenix3443's blog</title>", html)
+        self.assertEqual(self.pages[SITE + "/"].canonicals, [SITE + "/"])
+        self.assertEqual(home.summaries, 10)
+        self.assertTrue(home.graph)
+        self.assertTrue(home.fullscreen)
 
     def test_archives_canonical_is_itself(self):
         parser = HeadParser()
