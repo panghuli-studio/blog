@@ -11,3 +11,12 @@
 - `make check` 检查脚本、文章排版、配图、中文标点、SEO 和配置；`npm test` 构建站点并运行浏览器检查。交付前都要通过。
 - 主站为 `blog.panghuli.tech`；可选子域名构建通过 `--baseURL` 覆盖地址，保持生产构建环境。
 - 推送到 `main` 会触发生产发布；本地验证不执行发布。
+
+
+<!-- studio:governance:start -->
+## Studio collaboration
+
+- Read the repository and directory instructions before editing. Keep each PR focused and preserve unrelated changes.
+- Validate affected components and report the checks and any gaps. Keep credentials, user records and private infrastructure details out of commits, logs and PRs.
+- For shared changes, identify affected clients and release channels. A merge reminder requests a decision. Follow the project's release authorization and verify the published version separately.
+<!-- studio:governance:end -->
