@@ -78,14 +78,14 @@ hugo new content posts/<slug>/index.md
 
 ### 检查
 
-提交前两条都要通过，PR 上的 CI 跑的是同样的命令：
+本地提交前运行下列两条命令。PR 和手动检查运行 `make check`、JavaScript 语法检查和 `npm run build`。浏览器测试只在本地开发阶段运行。
 
 | 命令 | 检查内容 |
 | --- | --- |
 | `make check` | Shell 脚本和 Hugo 版本提醒脚本；开启草稿构建且不允许警告；Hugo 版本各处一致；配图位置、替代文字、配色和宽度；中文标点；页面里没有未渲染的 `**`；SEO（robots.txt、站点地图、canonical、结构化数据、列表页描述、标题不重复、站内链接都能打开、图标大小） |
 | `npm test` | 完整构建后用浏览器检查首页、搜索、深浅色切换、归档、分类、标签、关于页、公式、配图及手机上点开缩放、手机导航和访问统计 |
 
-第一次跑 `npm test` 前先执行 `npx playwright install chromium`。
+首次在本地运行 `npm test` 前执行 `npx playwright install --only-shell chromium`。记录提交、浏览器版本和验收结果。
 
 ### 发布
 

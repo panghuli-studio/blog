@@ -76,7 +76,7 @@ tags: ["hugo", "blog", "cloudflare", "playwright", "static-site"]
 
 静态博客最容易在无意间引入两类问题：一是排版与 SEO 退化（坏链、缺 `description`、中文里混入英文标点、引用了外部失效图床），二是改完样式或主题升级后某个页面静默崩坏。
 
-因此本仓库维护了两层自动化检查，每次提交 PR 都会在 CI 里全量跑一遍：
+提交 PR 后，CI 会检查文章、站点配置和生成的 HTML，再构建整个站点。搜索、主题切换和手机导航需要实际操作页面，我在本地开发时用 Playwright 验证这些交互。
 
 1. **静态与内容检查（`make check`）**
    - `scripts/check_cjk_punctuation.py`：检查所有中文正文是否存在紧贴汉字的英文标点。
