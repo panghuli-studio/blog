@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="447" viewBox="0 0 1000 639" role="img" aria-labelledby="t d">
+<title id="t">API 密钥像门禁卡：Issuer ID 是发卡单位编号，Key ID 是卡号，.p8 是卡里的芯片；团队卡覆盖所有应用并按角色限功能，个人卡跟随本人权限。</title>
+<desc id="d">API 密钥像门禁卡：Issuer ID 是发卡单位编号，Key ID 是卡号，.p8 是卡里的芯片；团队卡覆盖所有应用并按角色限功能，个人卡跟随本人权限。</desc>
+<metadata id="blog-figure-spec">{&quot;template&quot;: &quot;analogy&quot;, &quot;alt&quot;: &quot;API 密钥像门禁卡：Issuer ID 是发卡单位编号，Key ID 是卡号，.p8 是卡里的芯片；团队卡覆盖所有应用并按角色限功能，个人卡跟随本人权限。&quot;, &quot;cards&quot;: [{&quot;id&quot;: &quot;ids&quot;, &quot;kind&quot;: &quot;id-card&quot;, &quot;title&quot;: &quot;发卡单位编号&quot;, &quot;fill&quot;: &quot;illus_blue&quot;, &quot;lines&quot;: [&quot;Issuer ID&quot;, &quot;卡号 ↔ Key ID&quot;]}, {&quot;id&quot;: &quot;chip&quot;, &quot;kind&quot;: &quot;key&quot;, &quot;title&quot;: &quot;卡里的芯片&quot;, &quot;fill&quot;: &quot;illus_photo&quot;, &quot;lines&quot;: [&quot;.p8 ↔ 芯片，只发一次&quot;, &quot;丢了只能挂失重办&quot;]}, {&quot;id&quot;: &quot;team&quot;, &quot;kind&quot;: &quot;badge&quot;, &quot;title&quot;: &quot;公司通用门禁卡&quot;, &quot;fill&quot;: &quot;illus_mint&quot;, &quot;lines&quot;: [&quot;团队密钥&quot;, &quot;能进所有房间&quot;, &quot;按角色限功能&quot;]}, {&quot;id&quot;: &quot;person&quot;, &quot;kind&quot;: &quot;badge&quot;, &quot;title&quot;: &quot;员工本人的门卡&quot;, &quot;fill&quot;: &quot;illus_blue&quot;, &quot;lines&quot;: [&quot;个人密钥&quot;, &quot;能进哪些房间&quot;, &quot;跟着本人权限走&quot;]}], &quot;footnote&quot;: &quot;门禁卡能补办同号卡，.p8 丢了只能生成新密钥。&quot;}</metadata>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10Z" fill="#2b2d3a"/></marker><style>text{font-family:PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, sans-serif;text-anchor:middle}.t{font-size:41px;font-weight:600;fill:#2b2d3a}.n{font-size:36px;font-weight:400;fill:#5b5f73}.l{font-size:33px;font-weight:400;fill:#5b5f73}.f{font-size:33px;font-weight:400;fill:#5b5f73}</style></defs>
+<rect width="1000" height="639" rx="10" fill="#f4f4f5"/>
+<rect x="24.0" y="24.0" width="464.0" height="257.0" rx="10" fill="#ffffff"/><path d="M24.0 84.0V34.0Q24.0 24.0 34.0 24.0H478.0Q488.0 24.0 488.0 34.0V84.0Z" fill="#cfe3ff"/><rect x="44.0" y="34.0" width="32" height="40" rx="4" fill="#d9dbe6" stroke="#b8bccb" stroke-width="2"/><path d="M88.0 46.0H464.0M88.0 62.0H440.0" stroke="#b8bccb" stroke-width="4" stroke-linecap="round"/><rect x="24.0" y="24.0" width="464.0" height="257.0" rx="10" fill="none" stroke="#2b2d3a" stroke-width="2"/>
+<text x="256.0" y="130.1" class="t">发卡单位编号</text>
+<text x="256.0" y="176.7" class="n">Issuer ID</text>
+<text x="256.0" y="221.7" class="n">卡号 ↔ Key ID</text>
+<rect x="512.0" y="24.0" width="464.0" height="257.0" rx="10" fill="#ffffff"/><path d="M512.0 84.0V34.0Q512.0 24.0 522.0 24.0H966.0Q976.0 24.0 976.0 34.0V84.0Z" fill="#d9dbe6"/><circle cx="722.0" cy="54.0" r="12" fill="#ffffff" stroke="#2b2d3a" stroke-width="3"/><path d="M734.0 54.0H774.0M764.0 54.0V64.0M772.0 54.0V61.0" stroke="#2b2d3a" stroke-width="3" stroke-linecap="round"/><rect x="512.0" y="24.0" width="464.0" height="257.0" rx="10" fill="none" stroke="#2b2d3a" stroke-width="2"/>
+<text x="744.0" y="130.1" class="t">卡里的芯片</text>
+<text x="744.0" y="176.7" class="n">.p8 ↔ 芯片，只发一次</text>
+<text x="744.0" y="221.7" class="n">丢了只能挂失重办</text>
+<rect x="24.0" y="301.0" width="464.0" height="257.0" rx="10" fill="#ffffff"/><path d="M24.0 361.0V311.0Q24.0 301.0 34.0 301.0H478.0Q488.0 301.0 488.0 311.0V361.0Z" fill="#d5f0e3"/><rect x="240.0" y="309.0" width="32" height="6" rx="3" fill="#f4f4f5" stroke="#b8bccb" stroke-width="2"/><circle cx="256.0" cy="337.0" r="16" fill="#d9dbe6" stroke="#b8bccb" stroke-width="2"/><rect x="24.0" y="301.0" width="464.0" height="257.0" rx="10" fill="none" stroke="#2b2d3a" stroke-width="2"/>
+<text x="256.0" y="407.1" class="t">公司通用门禁卡</text>
+<text x="256.0" y="453.7" class="n">团队密钥</text>
+<text x="256.0" y="498.7" class="n">能进所有房间</text>
+<text x="256.0" y="543.7" class="n">按角色限功能</text>
+<rect x="512.0" y="301.0" width="464.0" height="257.0" rx="10" fill="#ffffff"/><path d="M512.0 361.0V311.0Q512.0 301.0 522.0 301.0H966.0Q976.0 301.0 976.0 311.0V361.0Z" fill="#cfe3ff"/><rect x="728.0" y="309.0" width="32" height="6" rx="3" fill="#f4f4f5" stroke="#b8bccb" stroke-width="2"/><circle cx="744.0" cy="337.0" r="16" fill="#d9dbe6" stroke="#b8bccb" stroke-width="2"/><rect x="512.0" y="301.0" width="464.0" height="257.0" rx="10" fill="none" stroke="#2b2d3a" stroke-width="2"/>
+<text x="744.0" y="407.1" class="t">员工本人的门卡</text>
+<text x="744.0" y="453.7" class="n">个人密钥</text>
+<text x="744.0" y="498.7" class="n">能进哪些房间</text>
+<text x="744.0" y="543.7" class="n">跟着本人权限走</text>
+<path d="M24 572.0H976" fill="none" stroke="#b8bccb" stroke-width="1"/>
+<text x="500.0" y="611.0" class="f">门禁卡能补办同号卡，.p8 丢了只能生成新密钥。</text>
+</svg>
