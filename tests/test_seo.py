@@ -46,12 +46,14 @@ class HeadParser(HTMLParser):
     def __init__(self):
         super().__init__()
         self.canonicals, self.json_ld, self.h1, self.meta = [], [], 0, {}
+        self.canonical_modifiers = set()
         self._json_ld = None
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         if tag == "link" and attrs.get("rel") == "canonical":
             self.canonicals.append(attrs.get("href"))
+            self.canonical_modifiers.update(attrs.keys() & {"type", "media", "lang", "hreflang"})
         elif tag == "meta" and attrs.get("name"):
             self.meta[attrs["name"]] = attrs.get("content")
         elif tag == "h1":
@@ -182,6 +184,7 @@ class SeoChecks(unittest.TestCase):
             with self.subTest(url=url):
                 self.assertTrue(url.startswith(SITE + "/"))
                 self.assertEqual(page.canonicals, [url])
+                self.assertFalse(page.canonical_modifiers)
                 self.assertEqual(page.h1, 1)
                 self.assertNotIn("noindex", page.meta.get("robots", ""))
 

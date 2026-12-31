@@ -130,7 +130,7 @@
 {{- end -}}
 
 {{- /* Canonical and pagination links */ -}}
-<link rel="canonical" type="text/html" href="{{ .Permalink }}" title="{{ $title }}" />
+<link rel="canonical" href="{{ .Permalink }}" title="{{ $title }}" />
 {{- with .Prev -}}
   <link rel="prev" type="text/html" href="{{ .Permalink }}" title="{{ .Title }}" />
 {{- end -}}
