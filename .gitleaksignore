@@ -1,0 +1,20 @@
+# 2026-12-30: Upstream Waline 2.15.8 bundled public GIPHY client API key in vendored theme JS (removed from main).
+99214afe90779b8df9e342f523b8a1f53d577d2c:_vendor/github.com/hugo-next/hugo-theme-next/static/js/3rd/waline/2.15.8/waline.min.js:generic-api-key:1
+# 2026-12-30: Historical PR ref copy of upstream Waline 2.15.8 bundled public GIPHY client API key in vendored theme JS.
+ac106a2cf49237ba4df943409597ada96c6b0787:_vendor/github.com/hugo-next/hugo-theme-next/static/js/3rd/waline/2.15.8/waline.min.js:generic-api-key:1
+# 2026-12-30: Upstream Waline 3.5.7 bundled public GIPHY client API key in vendored theme JS (removed from main).
+99214afe90779b8df9e342f523b8a1f53d577d2c:_vendor/github.com/hugo-next/hugo-theme-next/static/js/3rd/waline/3.5.7/waline.min.js:generic-api-key:1
+# 2026-12-30: Historical PR ref copy of upstream Waline 3.5.7 bundled public GIPHY client API key in vendored theme JS.
+ac106a2cf49237ba4df943409597ada96c6b0787:_vendor/github.com/hugo-next/hugo-theme-next/static/js/3rd/waline/3.5.7/waline.min.js:generic-api-key:1
+# 2026-12-30: Upstream Waline 3.5.7 UMD bundled public GIPHY client API key in vendored theme JS (removed from main).
+99214afe90779b8df9e342f523b8a1f53d577d2c:_vendor/github.com/hugo-next/hugo-theme-next/static/js/3rd/waline/3.5.7/waline.umd.min.js:generic-api-key:1
+# 2026-12-30: Historical PR ref copy of upstream Waline 3.5.7 UMD bundled public GIPHY client API key in vendored theme JS.
+ac106a2cf49237ba4df943409597ada96c6b0787:_vendor/github.com/hugo-next/hugo-theme-next/static/js/3rd/waline/3.5.7/waline.umd.min.js:generic-api-key:1
+# 2026-12-30: Public kubeadm CA certificate SHA-256 hash (--discovery-token-ca-cert-hash) in archived LAN tutorial post.
+20b499412a72c89abb2fc6ae31c01868cd0dad89:content/post/build-k8s-with-raspi/index.md:generic-api-key:191
+# 2026-12-30: Historical PR ref copy of public kubeadm CA certificate SHA-256 hash (--discovery-token-ca-cert-hash).
+017cfa56178644c71e810be1bd04ecb9f244ee26:content/post/build-k8s-with-raspi/index.md:generic-api-key:191
+# 2026-12-30: Public 33-byte Cosmos secp256k1 PubKey in local simd tutorial output, not a private key.
+b7f80414d2658246368f8880624a113e7f501689:content/posts/cosmos/index.md:generic-api-key:50
+# 2026-12-30: Historical PR ref copy of public 33-byte Cosmos secp256k1 PubKey in local simd tutorial output.
+a07c69f4f888b8597c58fe6322b033c5b99c2655:content/posts/cosmos/index.md:generic-api-key:50
