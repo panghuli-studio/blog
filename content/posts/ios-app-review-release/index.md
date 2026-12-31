@@ -40,22 +40,26 @@ tags: ["ios", "app-review", "app-store-connect", "release"]
 
 后台显示的必填校验只是其中一部分。它能发现空字段，通常不能替你判断演示密码实际能不能登录，或第一张截图是不是放错语言。可按[正式提交流程](https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/submit-an-app/)操作，检查版本是否已关联正确构建，并完成实际“提交审核”，不要只停在保存资料或加入待提交列表。
 
+![版本关联正确构建后，保存资料、加入待提交列表，再实际提交审核，进入等待审核。](review-submit-flow.svg)
+
 ## 选好审核通过后的动作
 
 提交时还要选发布方式：手动发布、审核通过后自动发布，或通过且不早于指定日期发布。首次上线想再做一次确认，可以选择手动发布，但要记得审核通过后还有一步。“指定日期”不能保证 Apple 一定在那之前完成审核。发布选项的含义见[官方发布方式说明](https://developer.apple.com/help/app-store-connect/manage-your-apps-availability/select-an-app-store-version-release-option/)。
 
 ## 看懂状态，才知道还缺什么
 
-提交后按后台状态看审核进度：
+提交后按后台状态看审核进度，两图展示流转，图下是关注项：
 
-| 后台状态示例 | 当前含义 | 接下来关注什么 |
-|---|---|---|
-| Prepare for Submission | 仍在准备 | 缺项与构建关联 |
-| Waiting for Review | 已提交并等待审核 | 通知与审核条件是否持续有效 |
-| In Review | 正在审核 | 是否收到问题或补充要求 |
-| Rejected | 本次有未通过项 | 具体条款、说明与复现 |
-| Pending Developer Release | 已通过，等开发者发布 | 按原定计划执行发布 |
-| Ready for Distribution | 版本达到可分发状态 | 各地区可用性和实际商店页面 |
+![准备提交后进入等待审核和审核中，被拒后修改并重新提交回到等待审核。](review-submission-states.svg)
+
+![审核通过后，手动发布需等待开发者发布，自动发布可直接进入可供销售。](review-release-states.svg)
+
+- Prepare for Submission（仍在准备）：缺项与构建关联
+- Waiting for Review（已提交并等待审核）：通知与审核条件是否持续有效
+- In Review（正在审核）：是否收到问题或补充要求
+- Rejected（本次有未通过项）：具体条款、说明，以及能否重现问题
+- Pending Developer Release（已通过，等开发者发布）：按原定计划执行发布
+- Ready for Distribution（版本达到可分发状态）：各地区可用性和实际商店页面
 
 查[应用与提交状态说明](https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-submission-statuses/)，同时检查地区是否显示 Available，以及商店链接是否能实际提供下载。搜索结果可能另有索引延迟，搜不到不必然等于无法下载。
 
