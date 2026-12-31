@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="316" viewBox="0 0 1000 452" role="img" aria-labelledby="t d">
+<title id="t">会员费像交给商场的摊位年费；销售收入像顾客在商场统一收银台付款，商场扣掉抽成再结给你；服务器和维护像你自己付的水电和进货。</title>
+<desc id="d">会员费像交给商场的摊位年费；销售收入像顾客在商场统一收银台付款，商场扣掉抽成再结给你；服务器和维护像你自己付的水电和进货。</desc>
+<metadata id="blog-figure-spec">{&quot;template&quot;: &quot;analogy&quot;, &quot;alt&quot;: &quot;会员费像交给商场的摊位年费；销售收入像顾客在商场统一收银台付款，商场扣掉抽成再结给你；服务器和维护像你自己付的水电和进货。&quot;, &quot;cards&quot;: [{&quot;id&quot;: &quot;membership&quot;, &quot;kind&quot;: &quot;folder&quot;, &quot;title&quot;: &quot;摊位年费&quot;, &quot;lines&quot;: [&quot;会员费&quot;, &quot;交给商场&quot;], &quot;fill&quot;: &quot;illus_blue&quot;}, {&quot;id&quot;: &quot;sales&quot;, &quot;kind&quot;: &quot;folder&quot;, &quot;title&quot;: &quot;统一收银台&quot;, &quot;lines&quot;: [&quot;销售收入&quot;, &quot;顾客付款，商场&quot;, &quot;扣抽成再结给你&quot;], &quot;fill&quot;: &quot;illus_mint&quot;}, {&quot;id&quot;: &quot;maintenance&quot;, &quot;kind&quot;: &quot;folder&quot;, &quot;title&quot;: &quot;水电和进货&quot;, &quot;lines&quot;: [&quot;服务器和维护&quot;, &quot;你自己付&quot;], &quot;fill&quot;: &quot;illus_photo&quot;}], &quot;footnote&quot;: &quot;摊位费按年交，Apple 的抽成和税按每笔交易算。&quot;}</metadata>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10Z" fill="#2b2d3a"/></marker><style>text{font-family:PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, sans-serif;text-anchor:middle}.t{font-size:41px;font-weight:600;fill:#2b2d3a}.n{font-size:36px;font-weight:400;fill:#5b5f73}.l{font-size:33px;font-weight:400;fill:#5b5f73}.f{font-size:33px;font-weight:400;fill:#5b5f73}</style></defs>
+<rect width="1000" height="452" rx="10" fill="#f4f4f5"/>
+<rect x="24.0" y="24.0" width="301.3333333333333" height="347.0" rx="10" fill="#ffffff"/><path d="M24.0 120.0V34.0Q24.0 24.0 34.0 24.0H315.3333333333333Q325.3333333333333 24.0 325.3333333333333 34.0V120.0Z" fill="#cfe3ff"/><path d="M134.66666666666666 50.0H160.66666666666666L168.66666666666666 58.0H214.66666666666666V100.0H134.66666666666666Z" fill="#ffffff" stroke="#2b2d3a" stroke-width="2" stroke-linejoin="round"/><rect x="24.0" y="24.0" width="301.3333333333333" height="347.0" rx="10" fill="none" stroke="#2b2d3a" stroke-width="2"/>
+<text x="174.66666666666666" y="174.8" class="t">摊位年费</text>
+<text x="174.66666666666666" y="230.4" class="n">会员费</text>
+<text x="174.66666666666666" y="284.4" class="n">交给商场</text>
+<rect x="349.3333333333333" y="24.0" width="301.3333333333333" height="347.0" rx="10" fill="#ffffff"/><path d="M349.3333333333333 120.0V34.0Q349.3333333333333 24.0 359.3333333333333 24.0H640.6666666666666Q650.6666666666666 24.0 650.6666666666666 34.0V120.0Z" fill="#d5f0e3"/><path d="M460.0 50.0H486.0L494.0 58.0H540.0V100.0H460.0Z" fill="#ffffff" stroke="#2b2d3a" stroke-width="2" stroke-linejoin="round"/><rect x="349.3333333333333" y="24.0" width="301.3333333333333" height="347.0" rx="10" fill="none" stroke="#2b2d3a" stroke-width="2"/>
+<text x="500.0" y="174.8" class="t">统一收银台</text>
+<text x="500.0" y="230.4" class="n">销售收入</text>
+<text x="500.0" y="284.4" class="n">顾客付款，商场</text>
+<text x="500.0" y="338.4" class="n">扣抽成再结给你</text>
+<rect x="674.6666666666666" y="24.0" width="301.3333333333333" height="347.0" rx="10" fill="#ffffff"/><path d="M674.6666666666666 120.0V34.0Q674.6666666666666 24.0 684.6666666666666 24.0H966.0Q976.0 24.0 976.0 34.0V120.0Z" fill="#d9dbe6"/><path d="M785.3333333333333 50.0H811.3333333333333L819.3333333333333 58.0H865.3333333333333V100.0H785.3333333333333Z" fill="#ffffff" stroke="#2b2d3a" stroke-width="2" stroke-linejoin="round"/><rect x="674.6666666666666" y="24.0" width="301.3333333333333" height="347.0" rx="10" fill="none" stroke="#2b2d3a" stroke-width="2"/>
+<text x="825.3333333333333" y="174.8" class="t">水电和进货</text>
+<text x="825.3333333333333" y="230.4" class="n">服务器和维护</text>
+<text x="825.3333333333333" y="284.4" class="n">你自己付</text>
+<path d="M24 385.0H976" fill="none" stroke="#b8bccb" stroke-width="1"/>
+<text x="500.0" y="424.0" class="f">摊位费按年交，Apple 的抽成和税按每笔交易算。</text>
+</svg>
